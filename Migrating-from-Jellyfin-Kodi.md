@@ -1,6 +1,6 @@
 # Migrating from Jellyfin-Kodi
 
-Both add-ons write to Kodi's own database, so they must not be running at the same time and the old data has to go before Kofin syncs.
+Both add-ons write to Kodi's own database, so they must not be syncing libraries at the same time and the old data has to go before Kofin syncs (Kofin can be used along side jellyfin-kodi to browse libraries).
 
 1. **Disable or uninstall jellyfin-kodi.** Its background service must not be running.
 2. **Install Kofin** and open Add-ons → Video add-ons → Kofin → Settings → Account.
