@@ -11,6 +11,7 @@
 - [[Browsing vs syncing]]
 - [[Playback]]
 - [[Audio, subtitles and lyrics]]
+- [[Segment skipping and Up Next]]
 - [[Downloads]]
 - [[SyncPlay]]
 - [[Who's watching]]

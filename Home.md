@@ -19,6 +19,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[Browsing vs syncing]] — the one thing worth reading first
 - [[Playback]] — direct play, remux, transcode, HDR and resolution
 - [[Audio, subtitles and lyrics]]
+- [[Segment skipping and Up Next]]
 - [[Downloads]]
 - [[SyncPlay]]
 - [[Who's watching]]
