@@ -9,6 +9,7 @@ The library stays on the server. Kofin fetches each listing as you open it, and 
 - Nothing to sync, nothing to wait for, nothing to go stale.
 - Listings need the server, so they are as fast as it is.
 - The content lives inside the add-on: Kodi's own Movies and TV shows sections do not know about it, and neither do most skin widgets or "recently added".
+- You can download from it, but you cannot browse what you downloaded — the Downloaded entries are Kodi library rows, and with the server unreachable there is nothing left to reach the file through ([[Downloads]]).
 
 ## Syncing
 
@@ -17,12 +18,13 @@ Kofin writes the library into Kodi's own database as ordinary rows, and playback
 - The content *is* a Kodi library: skins, widgets, "recently added" and Kodi's own context menus all work with no idea Jellyfin is involved.
 - Browsing is local, so it is fast even when the server is not.
 - A background service keeps it current — over a websocket, and faster still with a companion server plugin ([[Companion server plugins]]).
+- Downloads get their own Downloaded movies, shows and episodes entries, so they are still there when the server is not.
 - The first sync takes a while, proportional to the library.
 - Kodi's database is per profile, and Kofin only writes database versions it has been tested against ([[Kodi version support]]).
 
 ## Choosing
 
-Sync the libraries you live in — the ones you want on your home screen, in widgets, and in Kodi's own sections. Leave the rest unsynced; they are still one click away inside the add-on, and they cost nothing when you are not looking at them.
+Sync the libraries you live in — the ones you want on your home screen, in widgets, and in Kodi's own sections, and anything you intend to download. Leave the rest unsynced; they are still one click away inside the add-on, and they cost nothing when you are not looking at them.
 
 Playback is identical either way: it always resolves through Kofin, so transcoding, resume, subtitles and [[SyncPlay]] behave the same.
 

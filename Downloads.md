@@ -10,6 +10,8 @@ Context menu on any item → **Jellyfin actions** → **Download**. Shows offer 
 
 Downloaded items get their own entries in Kodi's library — **Downloaded movies**, **Downloaded shows**, **Downloaded episodes** — and, for music, a Downloaded folder in the music library.
 
+Those entries are Kodi library rows, so **download from libraries you have synced**. Downloading from a browse-only library works and the file plays from disk, but it never appears in those entries — and once the server is unreachable there is no listing left to reach it through. See [[Browsing vs syncing]].
+
 **Parallel video downloads** (2) and **Parallel music downloads** (5) control how many run at once, and **Pause downloads during playback** keeps them out of the way while you are watching.
 
 ## Playing them
