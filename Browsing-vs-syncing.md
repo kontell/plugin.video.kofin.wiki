@@ -1,13 +1,12 @@
 # Browsing vs syncing
 
-Kofin can present a Jellyfin library two ways, and you pick per library on the Library tab. Both are supported, and most people end up using both at once.
+Kofin can present a Jellyfin library two ways. Both are supported, and you can use them at once.
 
 ## Browsing
 
 The library stays on the server. Kofin fetches each listing as you open it, and nothing is written to Kodi's database. This is how [JellyCon](https://github.com/jellyfin/jellycon) works.
 
 - Nothing to sync, nothing to wait for, nothing to go stale.
-- New items appear the moment the server has them.
 - Listings need the server, so they are as fast as it is.
 - The content lives inside the add-on: Kodi's own Movies and TV shows sections do not know about it, and neither do most skin widgets or "recently added".
 
