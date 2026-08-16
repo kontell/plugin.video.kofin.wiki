@@ -1,1 +1,40 @@
-Welcome to the plugin.video.kofin wiki!
+# Kofin
+
+Kodi video and music add-on for Jellyfin.
+
+Browse your Jellyfin libraries through the add-on, or sync the ones you choose into Kodi's own database so they behave like any other Kodi library — real rows that skins, widgets and "recently added" pick up without knowing Jellyfin is involved.
+
+Requires Kodi 21 "Omega" or Kodi 22 "Piers", and Jellyfin 10.11 or later.
+
+For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/pvr.kofin) add-on.
+
+## Getting started
+
+- [[Installation]]
+- [[Migrating from Jellyfin-Kodi]]
+- [[First run]]
+
+## Using Kofin
+
+- [[Browsing vs syncing]] — the one thing worth reading first
+- [[Playback]] — direct play, remux, transcode, HDR and resolution
+- [[Audio, subtitles and lyrics]]
+- [[Downloads]]
+- [[SyncPlay]]
+- [[Who's watching]]
+- [[Custom nodes and widgets]]
+- [[Settings reference]]
+
+## Keeping it working
+
+- [[Troubleshooting]]
+- [[Kodi version support]]
+- [[Companion server plugins]]
+- [[Uninstalling]]
+
+## Contributing
+
+- [[Building and testing]]
+- [[Architecture]]
+
+Bugs and feature requests go to [Issues](https://github.com/kontell/plugin.video.kofin/issues).
