@@ -29,13 +29,7 @@ Look in `userdata/advancedsettings.xml` for `<cleanonupdate>true</cleanonupdate>
 
 ### Music categories lost Genres, Artists and Albums
 
-Kodi uses your profile's music node folder instead of its own shipped one as soon as that folder exists, and never merges the two. Copy the defaults back in — existing files are kept:
-
-```sh
-cp -an /usr/share/kodi/system/library/music/. ~/.kodi/userdata/library/music/
-```
-
-Then reload the skin. Kodi's own folder is `system/library/music` inside the Kodi install directory.
+Kodi replaces its own music node tree with your profile's as soon as the profile has one, and never merges the two — so an older Kofin could hide the defaults the first time a music library synced. Update Kofin and restart Kodi: it puts Kodi's own nodes back at service start.
 
 ### A custom node or widget doesn't appear
 
