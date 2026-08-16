@@ -14,7 +14,7 @@ From that entry you can start a **New group…**, join one someone else has runn
 
 ## Get the server plugin
 
-SyncPlay works against a stock Jellyfin server, but works considerably better with [SyncPlay V2](https://github.com/kontell/jellyfin-plugin-syncplayv2) installed — see [[Companion server plugins]].
+SyncPlay works against a stock Jellyfin server, but works considerably better with [SyncPlay V2](https://github.com/kontell/jellyfin-plugin-syncplayv2) installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
 
 ## Downloads and groups
 
