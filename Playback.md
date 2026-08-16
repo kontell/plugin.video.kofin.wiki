@@ -33,6 +33,19 @@ The offered bitrates are **Context menu bitrates** on the Transcoding tab (3, 10
 
 **Transcode music** is separate and off by default. When on, **Maximum music bitrate** decides which tracks are worth transcoding, and **Music transcode codec** and **Music transcode bitrate** what they become.
 
+It also decides what Kofin writes into Kodi's music database, which is the part worth understanding before you flip it:
+
+| **Transcode music** | Each song row holds | |
+| --- | --- | --- |
+| **Off** | a direct link to your server — `…/Audio/<id>/stream.flac?static=true` | Kodi fetches the file itself. Nothing goes through the add-on, and the track arrives exactly as it is on the server. |
+| **On** | a `plugin://` path | Playback runs through Kofin, which is what lets it ask the server for a transcode. |
+
+Two consequences:
+
+**Changing it needs a repair.** The new form applies to songs written after the change, so existing rows keep the old one. Library tab → **Repair libraries**, and pick your music libraries.
+
+**Play music through Kodi's library, not by file path.** With direct links Kodi cannot match a raw server URL back to its song row: opened that way a track plays but arrives with no database id — no title, artist or album, and the play is never reported to your Jellyfin account. Everything that goes through the library is fine, which is Kodi's own music sections, Kofin's generated playlists, and widgets. It is only hand-made playlists and scripts holding raw URLs that lose the connection.
+
 ## See also
 
 - [[Audio and subtitles]] — track choice, and reaching tracks mid-playback
