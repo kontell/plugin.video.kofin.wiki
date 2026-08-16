@@ -40,8 +40,6 @@ It also decides what Kofin writes into Kodi's music database, which is the part 
 | **Off** | a direct link to your server — `…/Audio/<id>/stream.flac?static=true` | Kodi fetches the file itself. Nothing goes through the add-on, and the track arrives exactly as it is on the server. |
 | **On** | a `plugin://` path | Playback runs through Kofin, which is what lets it ask the server for a transcode. |
 
-Two consequences:
-
 **Changing it needs a repair.** The new form applies to songs written after the change, so existing rows keep the old one. Library tab → **Repair libraries**, and pick your music libraries.
 
 ## See also
