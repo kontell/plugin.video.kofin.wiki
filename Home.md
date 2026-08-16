@@ -18,12 +18,14 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 
 - [[Browsing vs syncing]] — the one thing worth reading first
 - [[Playback]] — direct play, remux, transcode, HDR and resolution
-- [[Audio, subtitles and lyrics]]
+- [[Audio and subtitles]]
+- [[Lyrics]]
 - [[Segment skipping and Up Next]]
 - [[Downloads]]
 - [[SyncPlay]]
 - [[Who's watching]]
 - [[Custom nodes and widgets]]
+- [[Skin integration]] — what skins can read, and [Contuary](https://github.com/kontell/skin.contuary)
 - [[Settings reference]]
 
 ## Keeping it working

@@ -10,12 +10,14 @@
 
 - [[Browsing vs syncing]]
 - [[Playback]]
-- [[Audio, subtitles and lyrics]]
+- [[Audio and subtitles]]
+- [[Lyrics]]
 - [[Segment skipping and Up Next]]
 - [[Downloads]]
 - [[SyncPlay]]
 - [[Who's watching]]
 - [[Custom nodes and widgets]]
+- [[Skin integration]]
 - [[Settings reference]]
 
 **Keeping it working**

@@ -65,6 +65,16 @@ Claude Code loads the skills from a plugin instead, if you prefer:
 
 Start the agent in `~/dev/plugin.video.kofin` and give it the problem, the versions and the log:
 
-> Load the kodi-drive skills, starting with kodi-orientation and kodi-triage. > > I'm running Kofin 0.17.0 on Kodi 21.3, against Jellyfin 10.11. My music library syncs but the albums have no artwork in Kodi. Debug logging is on and my log is at ~/.kodi/temp/kodi.log. > > Read the log and the add-on source in this repo, and tell me what is failing before you change anything. Kodi's source is in ~/dev/xbmc and Jellyfin's in ~/dev/jellyfin if you need them.
+```text
+Load the kodi-drive skills, starting with kodi-orientation and kodi-triage.
+
+I'm running Kofin 0.17.0 on Kodi 21.3, against Jellyfin 10.11. My music
+library syncs but the albums have no artwork in Kodi. Debug logging is on
+and my log is at ~/.kodi/temp/kodi.log.
+
+Read the log and the add-on source in this repo, and tell me what is failing
+before you change anything. Kodi's source is in ~/dev/xbmc and Jellyfin's in
+~/dev/jellyfin if you need them.
+```
 
 Two things make the difference: tell it the exact Kodi, Kofin and Jellyfin versions, and ask it to diagnose before it edits. If it finds a real bug, that diagnosis is exactly what an [issue](https://github.com/kontell/plugin.video.kofin/issues) wants.
