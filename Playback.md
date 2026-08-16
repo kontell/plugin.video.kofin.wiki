@@ -44,8 +44,6 @@ Two consequences:
 
 **Changing it needs a repair.** The new form applies to songs written after the change, so existing rows keep the old one. Library tab → **Repair libraries**, and pick your music libraries.
 
-**Play music through Kodi's library, not by file path.** With direct links Kodi cannot match a raw server URL back to its song row: opened that way a track plays but arrives with no database id — no title, artist or album, and the play is never reported to your Jellyfin account. Everything that goes through the library is fine, which is Kodi's own music sections, Kofin's generated playlists, and widgets. It is only hand-made playlists and scripts holding raw URLs that lose the connection.
-
 ## See also
 
 - [[Audio and subtitles]] — track choice, and reaching tracks mid-playback
