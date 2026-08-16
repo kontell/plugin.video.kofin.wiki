@@ -15,7 +15,7 @@
 - [[Segment skipping and Up Next]]
 - [[Downloads]]
 - [[SyncPlay]]
-- [[Who's watching]]
+- [[Who's watching|Whos-watching]]
 - [[Custom nodes and widgets]]
 - [[Skin integration]]
 - [[Settings reference]]

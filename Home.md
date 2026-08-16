@@ -23,7 +23,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[Segment skipping and Up Next]]
 - [[Downloads]]
 - [[SyncPlay]]
-- [[Who's watching]]
+- [[Who's watching|Whos-watching]]
 - [[Custom nodes and widgets]]
 - [[Skin integration]] — what skins can read, and [Contuary](https://github.com/kontell/skin.contuary)
 - [[Settings reference]]
