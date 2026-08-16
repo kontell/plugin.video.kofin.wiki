@@ -26,6 +26,8 @@ Kofin writes the library into Kodi's own database as ordinary rows, and playback
 
 Sync the libraries you live in — the ones you want on your home screen, in widgets, and in Kodi's own sections, and anything you intend to download. Leave the rest unsynced; they are still one click away inside the add-on, and they cost nothing when you are not looking at them.
 
+If the client is always on or used everyday syncing will be seamless but if the client is used infrequently the initial catch-up sync may be time consuming enough to be annoying.
+
 Playback is identical either way: it always resolves through Kofin, so transcoding, resume, subtitles and [[SyncPlay]] behave the same.
 
 You can change your mind at any time. Ticking a library syncs it; unticking removes its rows, nodes and playlists and leaves it browsable.
