@@ -1,6 +1,6 @@
 # Playback
 
-Everything on this page is the **Transcoding** tab, plus two entries on **Playback**.
+Everything on this page is the settings **Transcoding** tab, plus two entries on **Playback**.
 
 ## How a stream is chosen
 
