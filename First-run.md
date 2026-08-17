@@ -16,7 +16,7 @@ Log in stores a Jellyfin access token — not your password — in Kodi's add-on
 
 You can use Kofin now: open it and your libraries are there, served live from the server.
 
-To have libraries become part of Kodi's own library instead, go to the **Library** tab → **Select libraries to sync** and tick the ones you want. The background service syncs them; the first pass can take a while and later ones are incremental.
+To have libraries become part of Kodi's own library instead, go to the settings **Library** tab → **Select libraries to sync** and tick the ones you want. The background service syncs them; the first pass can take a while and later ones are incremental.
 
 Which to choose is [[Browsing vs syncing]] — it is the one page worth reading before you decide.
 
