@@ -8,7 +8,8 @@ The library stays on the server. Kofin fetches each listing as you open it, and 
 
 - Nothing to sync, nothing to wait for, nothing to go stale.
 - Listings need the server, so they are as fast as it is.
-- The content lives inside the add-on: Kodi's own Movies and TV shows sections do not know about it, and neither do most skin widgets or "recently added".
+- The content lives inside the add-on: Kodi's own Movies and TV shows sections do not know about it, and neither do skin widgets or "recently added".
+  - Add-on library paths can be used to integrate content into a skin and [[Custom nodes and widgets]] can be used to create any widget/ category supported by the Jellyfin server.
 - You can download from it, but you cannot browse what you downloaded — the Downloaded entries are Kodi library rows, and with the server unreachable there is nothing left to reach the file through ([[Downloads]]).
 
 ## Syncing
