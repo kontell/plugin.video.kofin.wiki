@@ -18,7 +18,7 @@ SyncPlay works against a stock Jellyfin server, but works considerably better wi
 
 ## Testing your server
 
-[syncplay-conformance](https://github.com/kontell/syncplay-conformance) drives your server with fake clients and checks the behaviours SyncPlay depends on — useful for finding out what your server actually supports before blaming an add-on.
+[syncplay-conformance](https://github.com/kontell/syncplay-conformance) drives your server with fake clients and checks the behaviours SyncPlay depends on — useful for finding out what your server actually supports before blaming a client.
 
 It needs Python 3.11+ and two or three throwaway users with SyncPlay access set to *Allow creating and joining groups* and at least one movie in their library:
 
