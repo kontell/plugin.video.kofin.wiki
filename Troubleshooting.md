@@ -35,6 +35,14 @@ Kodi replaces its own music node tree with your profile's as soon as the profile
 
 Kodi does not re-read a new or edited node file until the skin reloads. Reload the skin or restart Kodi. See [[Custom nodes and widgets]].
 
+### "Fine sync needs inputstream.tempo 21.4.1 / 22.4.1"
+
+Shown once when you join a SyncPlay group and the [inputstream.tempo](https://github.com/kontell/inputstream.tempo) add-on is missing, disabled, or older than 21.4.1 (Kodi 21) / 22.4.1 (Kodi 22). The group still follows commands; install or update the add-on from its [releases page](https://github.com/kontell/inputstream.tempo/releases) for fine sync. Older builds dropped the first packets after a seek, which some hardware decoders could not take — that is why they are refused. See [[SyncPlay]].
+
+### "Fine sync stopped: rate mismatch"
+
+A member's playback kept running away from the group at a steady rate, faster than a speed correction can keep up with, so Kofin stopped correcting that item. Almost always Kodi's *Sync playback to display* is on and the panel cannot match the video's frame rate (a 23.976 fps film on a 50 Hz mode runs 4 % fast). Turn that Kodi setting off. See [[SyncPlay]].
+
 ## Getting an AI agent to help
 
 Kofin is developed with [kodi-drive](https://github.com/kontell/kodi-drive) — a set of Kodi skills for coding agents, covering how Kodi actually behaves and how to find out. If you have Claude Code, Grok Build or any tool that reads the [Agent Skills](https://agentskills.io) standard, it can read your log, the add-on source and Kodi's own source and get much further than a forum post.

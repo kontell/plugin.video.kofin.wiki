@@ -6,6 +6,22 @@ Turn on **Enable SyncPlay** on the Playback tab. A **SyncPlay** entry appears at
 
 From that entry you can start a **New group…**, join one someone else has running, or **Leave group**. Start playing something while in a group and the group follows you.
 
+## Staying in sync
+
+Everyone converges on the group's commands — start, pause, seek. Between commands, **fine sync** keeps a member on the group position without skipping: when a member has slipped, it plays a few percent faster or slower for a few seconds to catch up, with the picture and subtitles following.
+
+Fine sync needs the [inputstream.tempo](https://github.com/kontell/inputstream.tempo) add-on, **21.4.1 (Kodi 21) / 22.4.1 (Kodi 22) or later**. Kofin lists it as a recommended dependency, so Kodi offers it where a build exists for your platform; without it a group still follows commands, and Kofin says so once when you join a group. Leave Kodi's own *Sync playback to display* **off** — fine sync is designed for that, and with it on playback follows the panel's refresh rate instead of real time.
+
+On the Playback tab:
+
+- **Fine sync through inputstream.tempo** — on by default. Direct-play video only: a transcoded stream or a music track follows commands alone. Audio is decoded to PCM for the session, so **passthrough is suspended** while you are in a group.
+- **Largest error closed by tempo (ms)** — up to this much slip is closed by a speed change; anything larger is closed with a skip. 2.5 seconds by default; higher means fewer skips and longer speed changes.
+- **Fastest correction speed (%)** — the most playback speed may change during a correction, 25 % by default (a 2.5 second slip takes 10 seconds). Changes above 5 % ramp in and out rather than jumping. Lower is less noticeable but slower.
+- **Shorter video queue during sessions (Kodi 22)** — sets Kodi's *Audio/video queue time* to 1 second while in a group and puts your value back afterwards, so a correction is heard in about 2 seconds instead of 5. Turn it off on a slow or unreliable network. Kodi 21's queue is fixed at 8 seconds.
+- **Group notifications** shows members joining and leaving, and waiting-for-others messages. Errors are always shown regardless.
+
+If playback on a member keeps running away from the group at a steady rate — typically *Sync playback to display* on with a panel that cannot match the frame rate — Kofin stops correcting that item and shows *Fine sync stopped: rate mismatch* once.
+
 ## Get the server plugin
 
 SyncPlay works against a stock Jellyfin server, but works considerably better with [SyncPlay V2](https://github.com/kontell/jellyfin-plugin-syncplayv2) installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
