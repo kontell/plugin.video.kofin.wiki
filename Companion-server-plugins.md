@@ -1,6 +1,6 @@
 # Companion server plugins
 
-Optional Jellyfin server plugins. Kofin works without them; each one makes a specific thing better.
+Optional Jellyfin server plugin, Kofin works bettwer with them.
 
 ## Install
 
@@ -15,15 +15,13 @@ Add the Kontell plugin repository, then install from the catalog - Jellyfin unpa
 
 Gives Kofin a typed change feed, so catching up after the add-on has been away touches only what actually changed instead of re-checking the library.
 
-Without it Kofin still keeps up, using the official KodiSyncQueue plugin if you have it, or real-time websocket updates if you have neither. The Library tab tells you which of the three is in play.
-
-Worth installing if you sync anything large.
+Without it Kofin uses the official KodiSyncQueue plugin, or real-time websocket updates if you have neither. The Library tab tells you which of the three is used.
 
 ## SyncPlay V2
 
 [jellyfin-plugin-syncplayv2](https://github.com/kontell/jellyfin-plugin-syncplayv2)
 
-Makes [[SyncPlay]] hold together properly. Stock SyncPlay works, but this is what it is developed against.
+Makes [[SyncPlay]] work better. Stock SyncPlay works, but this is what Kofin is developed against.
 
 ## On the Kodi side
 
