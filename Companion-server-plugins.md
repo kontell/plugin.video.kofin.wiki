@@ -2,6 +2,13 @@
 
 Optional Jellyfin server plugins. Kofin works without them; each one makes a specific thing better.
 
+## Install
+
+Add the Kontell plugin repository, then install from the catalog - Jellyfin unpacks the plugin into the right place (with the right ownership) itself:
+
+1.  Dashboard -> Plugins -> Manange Repositoires -> New Repository: `https://repository.kontell.workers.dev/jellyfin/manifest.json`
+2.  Dashboard -> Plugins -> Install Kofin Sync Queue & SyncPlay v2, then restart the server (more reliable to do this from systemd rather than the dashboard).
+
 ## KofinSyncQueue
 
 [jellyfin-plugin-kofinsyncqueue](https://github.com/kontell/jellyfin-plugin-kofinsyncqueue)
