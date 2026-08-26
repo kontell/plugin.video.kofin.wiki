@@ -11,15 +11,11 @@ Add the Kontell plugin repository, then install from the catalog - Jellyfin unpa
 
 ## KofinSyncQueue
 
-[jellyfin-plugin-kofinsyncqueue](https://github.com/kontell/jellyfin-plugin-kofinsyncqueue)
-
 Gives Kofin a typed change feed, so catching up after the add-on has been away touches only what actually changed instead of re-checking the library.
 
 Without it Kofin uses the official KodiSyncQueue plugin, or real-time websocket updates if you have neither. The Library tab tells you which of the three is used.
 
 ## SyncPlay V2
-
-[jellyfin-plugin-syncplayv2](https://github.com/kontell/jellyfin-plugin-syncplayv2)
 
 Makes [[SyncPlay]] work better. Stock SyncPlay works, but this is what Kofin is developed against.
 
