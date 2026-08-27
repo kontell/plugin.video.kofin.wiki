@@ -18,7 +18,7 @@ Kofin writes the library into Kodi's own database as ordinary rows, and playback
 
 - The content *is* a Kodi library: skins, widgets, "recently added" and Kodi's own context menus all work with no idea Jellyfin is involved.
 - Browsing is local, so it is fast even when the server is not.
-- A background service keeps it current — over a websocket, and faster still with a [companion server plugin]([[Companion server plugins]]).
+- A background service keeps it current — over a websocket, and faster still with a [[Companion server plugins]].
 - Downloads get their own Downloaded movies, shows and episodes entries, so they are still there when the server is not.
 - The first sync takes a while, proportional to the library.
 - Kodi's database is per profile, and Kofin only writes database versions it has been tested against ([[Kodi version support]]).
