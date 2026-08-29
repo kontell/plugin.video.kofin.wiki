@@ -27,17 +27,9 @@ Kofin writes only the Kodi database versions it has been tested against and refu
 
 Look in `userdata/advancedsettings.xml` for `<cleanonupdate>true</cleanonupdate>`. Kodi's clean pass treats plugin paths as missing files and deletes the rows. Kofin warns about this at startup and deliberately will not edit the file for you — remove the setting yourself.
 
-### Music categories lost Genres, Artists and Albums
-
-Kodi replaces its own music node tree with your profile's as soon as the profile has one, and never merges the two — so an older Kofin could hide the defaults the first time a music library synced. Update Kofin and restart Kodi: it puts Kodi's own nodes back at service start.
-
 ### A custom node or widget doesn't appear
 
 Kodi does not re-read a new or edited node file until the skin reloads. Reload the skin or restart Kodi. See [[Custom nodes and widgets]].
-
-### "Fine sync needs inputstream.tempo 21.4.1 / 22.4.1"
-
-Shown once when you join a SyncPlay group and the [inputstream.tempo](https://github.com/kontell/inputstream.tempo) add-on is missing, disabled, or older than 21.4.1 (Kodi 21) / 22.4.1 (Kodi 22). The group still follows commands; install or update the add-on from its [releases page](https://github.com/kontell/inputstream.tempo/releases) for fine sync. Older builds dropped the first packets after a seek, which some hardware decoders could not take — that is why they are refused. See [[SyncPlay]].
 
 ### "Fine sync stopped: rate mismatch"
 
