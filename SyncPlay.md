@@ -36,7 +36,7 @@ Transcoded playback is supported but fine sync will have to work harder for a tr
 
 ## Hot joining
 
-When a member joins an in-progress playback group, existing members should not be disturbed.
+When a member joins an in-progress group, existing members should not be disturbed.
 
 ## Testing your server
 
