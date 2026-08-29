@@ -26,6 +26,18 @@ If playback on a member keeps running away from the group at a steady rate — t
 
 SyncPlay works against a stock Jellyfin server, but works considerably better with [SyncPlay V2](https://github.com/kontell/jellyfin-plugin-syncplayv2) installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
 
+## Downloads
+
+If the item is downloaded on your device it plays from your disk while the group plays from the server; you stay in sync either way. See [[Downloads]].
+
+## Transcoding
+
+Transcoded playback is supported but fine sync will have to work harder for a transcoding member. When skipping expect a transcoding member to take a little time to catch up with the group, but they should catch up.
+
+## Hot joining
+
+When a member joins an in-progress playback group, existing members should not be disturbed.
+
 ## Testing your server
 
 [syncplay-conformance](https://github.com/kontell/syncplay-conformance) drives your server with fake clients and checks the behaviours SyncPlay depends on — useful for finding out what your server actually supports before blaming a client.
@@ -52,15 +64,3 @@ What to expect:
 - **With SyncPlay V2 installed:** the full suite should pass (`hot_join` needs plugin 10.11.0.2 or later).
 
 If SyncPlay only misbehaves through your reverse proxy, `python tools/doctor.py --base https://your.jellyfin.server --user alice:secret` checks the deployment itself — WebSocket upgrade, keep-alives, clock offset — with proxy templates in the kit's `docs/operators.md`.
-
-## Downloads
-
-If the item is downloaded on your device it plays from your disk while the group plays from the server; you stay in sync either way. See [[Downloads]].
-
-## Transcoding
-
-Transcoded playback is supported but fine sync will have to work harder for a transcoding member. When skipping expect a transcoding member to take a little time to catch up with the group, but they should catch up.
-
-## Hot joining
-
-When a member joins an in progress playback group existing watchers should not be disturbed.
