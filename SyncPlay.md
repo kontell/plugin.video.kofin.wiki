@@ -2,15 +2,15 @@
 
 Watch in step with other Jellyfin clients — everyone's playback starts, pauses and seeks together.
 
-Turn on **Enable SyncPlay** on the Playback tab. A **SyncPlay** entry appears at the root of the add-on; with the setting off there is no entry and no SyncPlay running at all.
+Turn on **Enable SyncPlay** on the Playback tab. A **SyncPlay** entry appears at the root of the add-on.
 
 From that entry you can start a **New group…**, join one someone else has running, or **Leave group**. Start playing something while in a group and the group follows you.
 
 ## Staying in sync
 
-Everyone converges on the group's commands — start, pause, seek. Between commands, **fine sync** keeps a member on the group position without skipping: when a member has slipped, it plays a few percent faster or slower for a few seconds to catch up, with the picture and subtitles following.
+Everyone converges on the group's commands — start, pause, seek. Between commands, **fine sync** keeps a member on the group position without skipping: when a member has slipped, it plays a few percent faster or slower for a few seconds to catch up.
 
-Fine sync needs the [inputstream.tempo](https://github.com/kontell/inputstream.tempo) add-on, **21.4.1 (Kodi 21) / 22.4.1 (Kodi 22) or later**. Kofin lists it as a recommended dependency, so Kodi offers it where a build exists for your platform; without it a group still follows commands, and Kofin says so once when you join a group. Leave Kodi's own *Sync playback to display* **off** — fine sync is designed for that, and with it on playback follows the panel's refresh rate instead of real time.
+Fine sync needs the [inputstream.tempo](https://github.com/kontell/inputstream.tempo) add-on. Kofin lists it as a recommended dependency, so Kodi offers it where a build exists for your platform; without it a group still follows commands, and Kofin says so once when you join a group. Kodi's *Sync playback to display* needs to be turned off for fine sync to work.
 
 On the Playback tab:
 
@@ -53,6 +53,14 @@ What to expect:
 
 If SyncPlay only misbehaves through your reverse proxy, `python tools/doctor.py --base https://your.jellyfin.server --user alice:secret` checks the deployment itself — WebSocket upgrade, keep-alives, clock offset — with proxy templates in the kit's `docs/operators.md`.
 
-## Downloads and groups
+## Downloads
 
 If the item is downloaded on your device it plays from your disk while the group plays from the server; you stay in sync either way. See [[Downloads]].
+
+## Transcoding
+
+Transcoded playback is supported but fine sync will have to work harder for a transcoding member. When skipping expect a transcoding member to take a little time to catch up with the group, but they should catch up.
+
+## Hot joining
+
+When a member joins an in progress playback group existing watchers should not be disturbed.
