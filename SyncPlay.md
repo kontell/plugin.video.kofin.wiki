@@ -24,7 +24,7 @@ On an Android device, use the Kodi screensaver to stop Android from sleeping or 
 
 ## Get the server plugin
 
-SyncPlay works against a stock Jellyfin server, but works considerably better with [SyncPlay V2](https://github.com/kontell/jellyfin-plugin-syncplayv2) installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
+SyncPlay works against a stock Jellyfin server, but works considerably better with SyncPlay V2 installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
 
 ## Downloads
 
@@ -60,7 +60,7 @@ python -m syncplay_kit run \
 
 What to expect:
 
-- **Stock Jellyfin (protocol v1):** most of the run fails, and that is the point. Only `group_info_members` tests plain v1 behaviour; the robustness checks (`group_wait_deadline`, `buffering_grace_*`) and every v2 scenario fail by design — they are exactly what [SyncPlay V2](https://github.com/kontell/jellyfin-plugin-syncplayv2) fixes.
+- **Stock Jellyfin (protocol v1):** most of the run fails, and that is the point. Only `group_info_members` tests plain v1 behaviour; the robustness checks (`group_wait_deadline`, `buffering_grace_*`) and every v2 scenario fail by design.
 - **With SyncPlay V2 installed:** the full suite should pass.
 
 If SyncPlay only misbehaves through your reverse proxy, `python tools/doctor.py --base https://your.jellyfin.server --user alice:secret` checks the deployment itself — WebSocket upgrade, keep-alives, clock offset — with proxy templates in the kit's `docs/operators.md`.
