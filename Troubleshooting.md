@@ -37,7 +37,7 @@ A member's playback kept running away from the group at a steady rate, faster th
 
 ## Getting an AI agent to help
 
-Kofin is developed with [kodi-drive](https://github.com/kontell/kodi-drive) — a set of Kodi skills for coding agents, covering how Kodi actually behaves and how to find out. If you have Claude Code, Grok Build or any tool that reads the [Agent Skills](https://agentskills.io) standard, it can read your log, the add-on source and Kodi's own source and get much further than a forum post.
+Kofin is developed with [kodi-drive](https://github.com/kontell/kodi-drive) — a set of Kodi skills for coding agents, covering how Kodi actually behaves and how to find out. If you have Claude Code, Grok Build or any tool that reads the [Agent Skills](https://agentskills.io) standard, it can read your log, the add-on source and Kodi's own source and reliably diagnose any problem.
 
 Clone what you want it to read:
 
