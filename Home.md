@@ -1,6 +1,6 @@
-Kodi video and music add-on for Jellyfin.
-
 # Kofin
+
+Kodi video and music add-on for Jellyfin.
 
 Browse your Jellyfin libraries through the add-on, or sync the ones you choose into Kodi's own database so they behave like any other Kodi library — real rows that skins, widgets and "recently added" pick up without knowing Jellyfin is involved.
 
