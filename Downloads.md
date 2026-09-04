@@ -49,4 +49,4 @@ Each has a companion "Skip … imports larger than" number. A server-side import
 
 **Transcode videos** shrinks downloads rather than taking the original, either over the limits here — **Maximum download bitrate**, **Maximum download resolution** — or because the Transcoding tab would have transcoded it anyway (HDR, codec). Music has the same three: **Transcode music**, **Transcode music over**, **Transcode music to** and **Transcoded music bitrate**.
 
-**Export NFO files and artwork** writes metadata beside the media, for when the files are also read by something that is not Kodi.
+**Export NFO files and artwork** writes metadata beside the media, for when the files are also read by a separate Kodi profile or something that is not Kodi.
