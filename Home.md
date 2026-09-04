@@ -42,4 +42,4 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 
 Bugs and feature requests go to [Issues](https://github.com/kontell/plugin.video.kofin/issues).
 
-For support, see the Kodi forum [thread](https://forum.kodi.tv/showthread.php?tid=388267)
+For support, see the Kodi forum [thread](https://forum.kodi.tv/showthread.php?tid=388267).
