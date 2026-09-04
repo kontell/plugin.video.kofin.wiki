@@ -40,5 +40,3 @@ English lives in `resources/language/resource.language.en_gb/strings.po`. **The 
 ## Contributing
 
 Issues and pull requests: [github.com/kontell/plugin.video.kofin](https://github.com/kontell/plugin.video.kofin).
-
-Kodi behaviour that is not specific to this add-on belongs in [kodi-drive](https://github.com/kontell/kodi-drive) instead, so it gets found once rather than rediscovered.
