@@ -31,7 +31,7 @@ tools/dev-install.sh      # rsync the working tree into ~/.kodi/addons and reloa
 tools/build.py [OUTDIR]   # a Kodi-installable zip (default ./dist)
 ```
 
-A change to the background service needs the add-on disabled and re-enabled to take effect. A new `strings.po` id needs a full Kodi restart — Kodi caches add-on strings for the life of the process.
+A change to the background service needs the add-on disabled and re-enabled to take effect.
 
 ## Translations
 
