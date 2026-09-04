@@ -1,4 +1,4 @@
-**[[Home]]**
+**[[Kofin]]**
 
 **Getting started**
 
