@@ -17,7 +17,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 ## Using Kofin
 
 - [[Browsing vs syncing]] — the one thing worth reading first
-- [[Playback]] — direct play, remux, transcode, HDR and resolution
+- [[Playback]]
 - [[Audio and subtitles]]
 - [[Lyrics]]
 - [[Segment skipping and Up Next]]
@@ -25,7 +25,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[SyncPlay]]
 - [[Who's watching|Whos-watching]]
 - [[Custom nodes and widgets]]
-- [[Skin integration]] — what skins can read, and [Contuary](https://github.com/kontell/skin.contuary)
+- [[Skin integration]]
 - [[Settings reference]]
 
 ## Keeping it working
@@ -41,3 +41,5 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[Architecture]]
 
 Bugs and feature requests go to [Issues](https://github.com/kontell/plugin.video.kofin/issues).
+
+For support, see the Kodi forum [thread](https://forum.kodi.tv/showthread.php?tid=388267)
