@@ -15,7 +15,7 @@ Server address, **Log in…** / **Log out**, and the server and user you are con
 | **Select libraries to sync** | Which server libraries become Kodi library rows ([[Browsing vs syncing]]) |
 | **Synced libraries** / **Sync status** | Read-only: what is synced and how it is going |
 | **Update libraries** | Run a sync now |
-| **Repair libraries** | Re-check everything rather than only what changed |
+| **Repair libraries** | Re-build everything rather than only what changed |
 | **Refresh boxsets** | Rebuild movie sets |
 | **Notify about new content** | Toast when new items are added [on] |
 | **Movies: prefer critic rating** | Rotten Tomatoes instead of the community rating, rescaled to Kodi's ten [off] |
