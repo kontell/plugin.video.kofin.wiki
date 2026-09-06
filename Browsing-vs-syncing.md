@@ -10,7 +10,7 @@ The library stays on the server. Kofin fetches each listing as you open it, and 
 - Listings need the server, so they are as fast as it is.
 - The content lives inside the add-on: Kodi's own Movies and TV shows sections do not know about it, and neither do skin widgets or "recently added".
 - Add-on library paths can be used to integrate content into a skin and [[Custom nodes and widgets]] can be used to create any widget/ category supported by the Jellyfin server.
-- You can download from it, but you cannot browse what you downloaded — the Downloaded entries are Kodi library rows, and with the server unreachable there is nothing left to reach the file through ([[Downloads]]).
+- You can download from it, but you cannot browse what you downloaded.
 
 ## Syncing
 
@@ -19,13 +19,12 @@ Kofin writes the library into Kodi's own database, and playback resolves back th
 - The content *is* a Kodi library: skins, widgets, "recently added" and Kodi's own context menus all work with no idea Jellyfin is involved.
 - Browsing is local, so it is fast even when the server is not.
 - A background service keeps it current — over a websocket, and faster still with a [[Companion server plugins]].
-- Downloads get their own Downloaded movies, shows and episodes entries, so they are still there when the server is not.
-- The first sync takes a while, proportional to the library.
-- Kodi's database is per profile, and Kofin only writes database versions it has been tested against ([[Kodi version support]]).
+- Downloads get their own Downloaded movies, shows and episodes entries.
+- The first sync takes a while, proportional to the library size.
 
 ## Choosing
 
-Sync the libraries you live in — the ones you want on your home screen, in widgets, and in Kodi's own sections, and anything you intend to download. Leave the rest unsynced; they are still one click away inside the add-on, and they cost nothing when you are not looking at them.
+For the best experience, sync the libraries.
 
 If the client is always on or used everyday syncing will be seamless but if the client is used infrequently the initial catch-up sync may be time consuming enough to be annoying.
 
