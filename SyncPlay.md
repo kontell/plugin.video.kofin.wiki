@@ -2,13 +2,13 @@
 
 Watch in step with other Jellyfin clients — everyone's playback starts, pauses and seeks together.
 
-Turn on **Enable SyncPlay** on the Playback tab. A **SyncPlay** entry appears at the root of the add-on.
+Turn on *Enable SyncPlay* on the Playback tab. A *SyncPlay* entry appears at the root of the add-on.
 
-From that entry you can start a **New group…**, join one someone else has running, or **Leave group**. Start playing something while in a group and the group follows you.
+From that entry you can start a *New group*, join one someone else has running, or *Leave group*. Start playing something while in a group and the group follows you.
 
 ## Staying in sync
 
-Everyone converges on the group's commands — start, pause, seek. Between commands, **fine sync** keeps a member on the group position without skipping: when a member has slipped, it plays a few percent faster or slower for a few seconds to catch up.
+Everyone converges on the group's commands — start, pause, seek. Between commands, *fine sync* keeps a member on the group position without skipping: when a member has slipped, it plays a few percent faster or slower for a few seconds to catch up.
 
 Fine sync needs the [inputstream.tempo](https://github.com/kontell/inputstream.tempo) add-on. Kofin lists it as a recommended dependency, so Kodi offers it where a build exists for your platform; without it a group still follows commands, and Kofin says so once when you join a group. Kodi's *Sync playback to display* needs to be turned off for fine sync to work.
 
