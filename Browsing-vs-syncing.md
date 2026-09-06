@@ -1,6 +1,6 @@
 # Browsing vs syncing
 
-Kofin can present a Jellyfin library two ways and you can use them at once.
+Kofin can present a Jellyfin library in two ways and you can use them at once.
 
 ## Browsing
 
