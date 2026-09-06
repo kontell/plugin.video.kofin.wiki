@@ -1,6 +1,6 @@
 # Browsing vs syncing
 
-Kofin can present a Jellyfin library two ways. Both are supported, and you can use them at once.
+Kofin can present a Jellyfin library two ways and you can use them at once.
 
 ## Browsing
 
@@ -14,7 +14,7 @@ The library stays on the server. Kofin fetches each listing as you open it, and 
 
 ## Syncing
 
-Kofin writes the library into Kodi's own database as ordinary rows, and playback resolves back through the add-on. This is how [jellyfin-kodi](https://github.com/jellyfin/jellyfin-kodi) works.
+Kofin writes the library into Kodi's own database, and playback resolves back through the add-on. This is how [jellyfin-kodi](https://github.com/jellyfin/jellyfin-kodi) works.
 
 - The content *is* a Kodi library: skins, widgets, "recently added" and Kodi's own context menus all work with no idea Jellyfin is involved.
 - Browsing is local, so it is fast even when the server is not.
