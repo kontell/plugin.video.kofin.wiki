@@ -2,7 +2,7 @@
 
 ## Which tracks you get
 
-**Use Jellyfin's default tracks** (Playback tab, on by default) makes Kofin honour the audio and subtitle preferences set on your Jellyfin account, so a device using Kofin picks the same tracks as the web client. Turn it off to let Kodi's own language preferences decide.
+**Use Jellyfin's default tracks** (Account tab, on by default) makes Kofin honour the audio and subtitle preferences set on your Jellyfin account, so a device using Kofin picks the same tracks as the web client. Turn it off to let Kodi's own language preferences decide; **Jellyfin account settings** is only shown while it is on.
 
 Your Jellyfin preferences are editable without leaving Kodi: Settings → Account → **Jellyfin account settings**.
 

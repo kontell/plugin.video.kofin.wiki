@@ -1,6 +1,6 @@
 # Playback
 
-Everything on this page is the settings **Transcoding** tab, plus two entries on **Playback**.
+Everything on this page is the settings **Transcoding** tab, plus **Resume offset** on **Advanced**.
 
 ## How a stream is chosen
 
@@ -27,7 +27,7 @@ The offered bitrates are **Context menu bitrates** on the Transcoding tab (3, 10
 
 ## Resume
 
-**Resume offset** on the Playback tab rewinds a few seconds when you resume something, so you get a run-up rather than landing mid-word. The default is 10 seconds back.
+**Resume offset** on the Advanced tab rewinds a few seconds when you resume something, so you get a run-up rather than landing mid-word. The default is 10 seconds back.
 
 ## Music
 

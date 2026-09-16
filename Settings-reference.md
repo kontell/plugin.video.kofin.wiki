@@ -4,7 +4,7 @@ Every tab in Kofin's settings, in order. Defaults in brackets.
 
 ## Account
 
-Server address, **Log in…** / **Log out**, and the server and user you are connected as. **Jellyfin account settings** edits your server-side audio and subtitle preferences without leaving Kodi. **Test connection** re-checks the server without logging out.
+Server address, **Log in…** / **Log out**, and the server and user you are connected as. **Use Jellyfin's default tracks** (on by default) makes playback honour the audio and subtitle preferences on your Jellyfin account; **Jellyfin account settings** is only shown while that is on, and edits those preferences without leaving Kodi. **Test connection** re-checks the server without logging out.
 
 **Clean databases** (visible only while logged out) removes Kofin's and jellyfin-kodi's library data — see [[Migrating from Jellyfin-Kodi]] and [[Uninstalling]]. **Restart Kofin** bounces the background service.
 
@@ -32,15 +32,13 @@ Server address, **Log in…** / **Log out**, and the server and user you are con
 | **Chapter images from the server** | Jellyfin chapter thumbnails in Kodi's chapter list [on] |
 | **Pre-cache cast images when idle** | Instant cast art in info dialogs, at ~60 KB a person [off] |
 
-## Playback
+## Skip & Next
 
-Segments and Play Next ([[Segment skipping and Up Next]]), SyncPlay ([[SyncPlay]]), and:
+Media segment skipping and the Play Next prompt. See [[Segment skipping and Up Next]].
 
-| | |
-| --- | --- |
-| **Resume offset (seconds)** | Rewind on resume [10 back] |
-| **Use Jellyfin's default tracks** | Honour your server-side track preferences [on] |
-| **Jellyfin song lyrics** | Off, Kofin Lyrics, or hand to a lyrics addon ([[Lyrics]]) |
+## SyncPlay
+
+Watch in sync with other Jellyfin clients. See [[SyncPlay]].
 
 ## Transcoding
 
@@ -58,6 +56,8 @@ Off by default; everything about it is [[Downloads]].
 | **Notify on server connection changes** | [on] |
 | **Use the server's splashscreen as the backdrop** | Your server's own artwork behind the add-on [on] |
 | **Who's watching shortlist** | Which users the picker offers ([[Who's watching|Whos-watching]]) |
+| **Resume offset (seconds)** | Rewind on resume [10 back] |
 | **Enable Delete from server** | Adds Delete to the Jellyfin actions menu. Permanent, and for everyone [off] |
 | **Delete without confirmation** | [off] |
 | **Offer to delete after watching** | Always asks, whatever the setting above says [off] |
+| **Reuse language invoker** | Faster plugin listings. Turn off if several skin widgets load `plugin://` paths at once; needs a Kodi restart [[Custom nodes and widgets]] [on] |
