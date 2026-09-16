@@ -32,7 +32,7 @@ Server address, **Log in…** / **Log out**, and the server and user you are con
 | **Chapter images from the server** | Jellyfin chapter thumbnails in Kodi's chapter list [on] |
 | **Pre-cache cast images when idle** | Instant cast art in info dialogs, at ~60 KB a person [off] |
 
-## Skip & Next
+## Skipping & Next up
 
 Media segment skipping and the Play Next prompt. See [[Segment skipping and Up Next]].
 
@@ -55,8 +55,8 @@ Off by default; everything about it is [[Downloads]].
 | **Verify SSL certificate** | [on] |
 | **Notify on server connection changes** | [on] |
 | **Use the server's splashscreen as the backdrop** | Your server's own artwork behind the add-on [on] |
-| **Who's watching shortlist** | Which users the picker offers ([[Who's watching|Whos-watching]]) |
 | **Resume offset (seconds)** | Rewind on resume [10 back] |
+| **Who's watching shortlist** | Which users the picker offers ([[Who's watching|Whos-watching]]) |
 | **Enable Delete from server** | Adds Delete to the Jellyfin actions menu. Permanent, and for everyone [off] |
 | **Delete without confirmation** | [off] |
 | **Offer to delete after watching** | Always asks, whatever the setting above says [off] |
