@@ -51,4 +51,4 @@ Each has a companion "Skip … imports larger than" number so a batch bigger tha
 
 Music has the same capability: *Transcode music*, *Transcode music over*, *Transcode music to* and *Transcoded music bitrate*.
 
-**Export NFO files and artwork** writes metadata beside the media, for when the files are also read by a separate Kodi profile or other program.
+*Export NFO files and artwork* writes metadata beside the media, for when the files are also read by a separate Kodi profile or other program.
