@@ -1,12 +1,12 @@
 # Downloads
 
-Keep media on the device so it plays without the server — on a laptop going out, or a box on a flaky connection.
+Download video & music to the local device for offline usage or better performance on a poor connection.
 
-Turn on **Enable downloads** on the Downloads tab. **Download location** is where files are kept; leave it empty and they go in the add-on's own profile folder.
+Turn on *Enable downloads* in the Downloads tab 
 
-## Downloading something
+## Downloading
 
-Context menu on any item → **Jellyfin actions** → **Download**. Shows offer to take the whole series. The same menu has *Cancel download* while one is running and **Delete download** once it is there.
+Context menu on any item → *Jellyfin actions* → *Download*. Shows offer to take the whole series. The same menu has *Cancel download* while one is running and *Delete download* on completion.
 
 Downloaded items get their own entries in Kodi's library — *Downloaded movies*, *Downloaded shows*, *Downloaded episodes* — and, for music, a Downloaded folder in the music library.
 
@@ -26,27 +26,29 @@ Two things still stream: a request that names a specific stream or bitrate (a do
 
 ### Kodi download profile
 
-For an *offline view*, create a separate Kodi profile. In Kofin download settings turn on metadata export. Add the download location to your movies/ shows/ music librarie and set Kodi to use local metadata only.
+For an *offline view*, create a separate Kodi profile and in Kofin download settings turn on metadata export. Add the download location to your movies/ shows/ music libraries in the download profile and set Kodi to use local metadata only.
 
 This way your download profile will act like a regular kodi setup.
 
 ## Downloading automatically
 
-- **Download the next episodes automatically** keeps a few episodes ahead of where you are watching — **Episodes to keep ahead** decides how many.
-- **Shows downloading new episodes** picks which series that applies to.
-- **Download newly added movies**, **Download all new episodes** and **Download new albums** take new library content as it arrives.
+- *Download the next episodes automatically* keeps a few episodes ahead of where you are watching — *Episodes to keep ahead* decides how many.
+- *Shows downloading new episodes* picks which series that applies to.
+- *Download newly added movies*, *Download all new episodes* and *Download new albums* take new library content as it arrives.
 
-Each has a companion "Skip … imports larger than" number. A server-side import of 300 films is not something you want mirrored to a tablet, so a batch bigger than the limit is ignored.
+Each has a companion "Skip … imports larger than" number so a batch bigger than the limit is ignored.
 
 ## Clearing up
 
-- **Delete download after watching** — remove it once you have finished it.
-- **Delete download automatically** — remove it when the server says the item is watched, wherever it was watched.
-- **Delete stale downloads** with **Delete after (days)** — remove anything untouched for that long.
-- **Delete all downloads** on the settings tab clears everything at once.
+- *Delete download after watching* — remove it once you have finished it.
+- *Delete download automatically* — remove it when the server says the item is watched, wherever it was watched.
+- *Delete stale downloads* with *Delete after (days)* — remove anything untouched for that long.
+- *Delete all downloads* on the settings tab clears everything at once.
 
 ## Size and format
 
-**Transcode videos** shrinks downloads rather than taking the original, either over the limits here — **Maximum download bitrate**, **Maximum download resolution** — or because the Transcoding tab would have transcoded it anyway (HDR, codec). Music has the same three: **Transcode music**, **Transcode music over**, **Transcode music to** and **Transcoded music bitrate**.
+*Transcode videos* uses the server to transcode when over the limits here — *Maximum download bitrate*, *Maximum download resolution* — or because the Transcoding tab would have transcoded it anyway (HDR, codec). 
 
-**Export NFO files and artwork** writes metadata beside the media, for when the files are also read by a separate Kodi profile or something that is not Kodi.
+Music has the same capability: *Transcode music*, *Transcode music over*, *Transcode music to* and *Transcoded music bitrate*.
+
+**Export NFO files and artwork** writes metadata beside the media, for when the files are also read by a separate Kodi profile or other program.
