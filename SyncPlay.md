@@ -14,25 +14,25 @@ Fine sync needs the [inputstream.tempo](https://github.com/kontell/inputstream.t
 
 On the SyncPlay tab:
 
-- **Fine sync through inputstream.tempo** — on by default. Direct-play video only: a transcoded stream or a music track follows commands alone. Audio is decoded to PCM for the session, so **passthrough is suspended** while you are in a group.
-- **Largest error closed by tempo (ms)** — up to this much slip is closed by a speed change; anything larger is closed with a skip. 2.5 seconds by default; higher means fewer skips and longer speed changes.
-- **Fastest correction speed (%)** — the most playback speed may change during a correction, 25 % by default (a 2.5 second slip takes 10 seconds). Changes above 5 % ramp in and out rather than jumping. Lower is less noticeable but slower.
-- **Shorter video queue during sessions (Kodi 22)** — sets Kodi's *Audio/video queue time* to 1 second while in a group and puts your value back afterwards, so a correction is heard in about 2 seconds instead of 5. Turn it off on a slow or unreliable network. Kodi 21's queue is fixed at 8 seconds.
-- **Group notifications** shows members joining and leaving, and waiting-for-others messages. Errors are always shown regardless.
+- **Fine sync through inputstream.tempo** — on by default. Audio is decoded to PCM for the session, so *passthrough is suspended* while you are in a group.
+- *Largest error closed by tempo (ms)* — up to this much slip is closed by a speed change; anything larger is closed with a skip. 5 seconds by default; higher means fewer skips and longer speed changes.
+- *Fastest correction speed (%)* — the most playback speed may change during a correction, 25 % by default (a 2.5 second slip takes 10 seconds). Changes above 5 % ramp in and out rather than jumping. Lower is less noticeable but slower.
+- *Shorter video queue during sessions (Kodi 22)* — sets Kodi's *Audio/video queue time* to 1 second while in a group and puts your value back afterwards, so a correction is heard in about 2 seconds instead of 5. Turn it off on a slow or unreliable network. Kodi 21's queue is fixed at 8 seconds.
+- *Group notifications* shows members joining and leaving, and waiting-for-others messages. Errors are always shown regardless.
 
 On an Android device, use the Kodi screensaver to stop Android from sleeping or killing Kodi.
 
 ## Get the server plugin
 
-SyncPlay works against a stock Jellyfin server, but works considerably better with SyncPlay V2 installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
+SyncPlay works against a stock Jellyfin server, but works better with SyncPlay V2 installed — see [[Companion server plugins]]. The server plugin is backwards compatible with existing clients.
 
 ## Downloads
 
-If the item is downloaded on your device it plays from your disk while the group plays from the server; you stay in sync either way. See [[Downloads]].
+If the item is downloaded on your device it plays from your disk while the group plays from the server. See [[Downloads]].
 
 ## Transcoding
 
-Transcoded playback is supported but fine sync will have to work harder for a transcoding member. When skipping expect a transcoding member to take a little time to catch up with the group, but they should catch up.
+Transcoded playback is supported but fine sync will have to work harder for a transcoding member. When skipping, expect a transcoding member on a slow connection to take a little time to catch up with the group, but they should catch up. The video may also be restarted (automatically) for a skip with a transcoding member.
 
 ## Hot joining
 
@@ -60,7 +60,7 @@ python -m syncplay_kit run \
 
 What to expect:
 
-- **Stock Jellyfin (protocol v1):** most of the run fails, and that is the point. Only `group_info_members` tests plain v1 behaviour; the robustness checks (`group_wait_deadline`, `buffering_grace_*`) and every v2 scenario fail by design.
-- **With SyncPlay V2 installed:** the full suite should pass.
+- *Stock Jellyfin (protocol v1):* most of the run fails, and that is the point. Only `group_info_members` tests plain v1 behaviour; the robustness checks (`group_wait_deadline`, `buffering_grace_*`) and every v2 scenario fail by design.
+- *With SyncPlay V2 installed:* the full suite should pass.
 
 If SyncPlay only misbehaves through your reverse proxy, `python tools/doctor.py --base https://your.jellyfin.server --user alice:secret` checks the deployment itself — WebSocket upgrade, keep-alives, clock offset — with proxy templates in the kit's `docs/operators.md`.
