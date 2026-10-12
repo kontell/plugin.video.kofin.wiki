@@ -5,6 +5,7 @@
 - [[Installation]]
 - [[Migrating from Jellyfin-Kodi]]
 - [[First run]]
+- [[API sync variant]]
 
 **Using Kofin**
 

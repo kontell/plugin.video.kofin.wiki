@@ -2,6 +2,8 @@
 
 Kofin runs on Kodi 21 "Omega" and Kodi 22 "Piers".
 
+This page is about the 0.29 series and earlier. The [[API sync variant]] (0.90 and later) writes none of Kodi's databases, has no such gate and runs on Kodi 22 only.
+
 Syncing writes Kodi's own databases directly, so it is allowed only against database versions Kofin has been tested against. Any other version is **refused for writing** rather than risking your library:
 
 | Kodi | Video database | Music database |
