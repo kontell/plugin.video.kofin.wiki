@@ -33,7 +33,7 @@ Read each release's notes before updating between pre-releases; some ask for a l
 
 ## Upgrading from 0.29.x
 
-The two variants cannot share a library. The API variant does not adopt rows the SQL variant wrote, and the first time it sets a profile up, Kodi's video and music libraries must both be empty. Until they are it syncs nothing and its settings report **Library sync is off: Fresh native library required**; browsing and playback through the add-on still work.
+The two variants cannot share a library. The API variant does not adopt rows the SQL variant wrote, and the first time it sets a profile up, Kodi's video and music libraries must both be empty. Until they are it syncs nothing, and **Library status** on the Library tab of its settings reports **Library sync is off: Fresh native library required**; browsing and playback through the add-on still work.
 
 **Clean before you update.** The API variant has no **Clean databases** button.
 
@@ -67,12 +67,13 @@ Going back to 0.29.x needs the same clean start: the SQL variant does not adopt 
 - An import is a Kodi library scan, one at a time. Kofin shows a progress bar for its own part and Kodi shows its scanning dialog for video.
 - Two Kodi settings are changed for the import. **Ignore video extras on scan** is turned off once, with a notice, so that extras can be imported. **Download actor thumbnails** is turned off for the length of a large video scan and then put back.
 - One setting, **Library nodes and playlists**, switches the Kofin node tree, the smart playlists and the Jellyfin playlists together.
+- **Library status** on the Library tab lists each synced library with what is in Kodi and what is on the server, and names a library that needs a Repair.
 - Kodi's own Movies and TV shows nodes are added beside Kofin's the first time the tree is written. The home screen shows them after one Kodi restart.
 - Settings that only steered the direct database writer are gone: **Clean databases**, **Refresh boxsets**, the actor artwork pre-cache, the sync-during-playback limits and the language invoker toggle. A library leaves Kodi when you deselect it.
 
 ## Feature gaps
 
-What the SQL variant does and the API variant does not, as of 0.93.1.
+What the SQL variant does and the API variant does not, as of 0.93.2.
 
 ### Closed by the companion add-on
 
