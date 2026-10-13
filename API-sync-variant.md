@@ -31,9 +31,11 @@ Both variants share an add-on id, so once the development repository is installe
 
 ## Upgrading from 0.29.x
 
-The two variants cannot share a library. The API variant does not adopt rows the SQL variant wrote, and the first time it sets a profile up, Kodi's video and music libraries must both be empty. Until they are it syncs nothing, and **Library status** on the Library tab of its settings reports **Library sync is off: Fresh native library required**; browsing and playback through the add-on still work.
+The two variants cannot share a library. The API variant does not adopt rows the SQL variant wrote, and the first time it sets a profile up Kodi's library must hold none of them. Until then it syncs nothing, and **Library status** on the Library tab of its settings reports **Library sync is off**; browsing and playback through the add-on still work.
 
-**Clean before you update.** The API variant has no **Clean databases** button.
+From 0.93.4, local sources and other add-ons' library content can stay. Up to 0.93.3, Kodi's video and music libraries both had to be empty.
+
+**Clean before you update.** The API variant has no **Clean databases** button. The first two ways below empty Kodi's whole video and music library, local sources included; the third removes Kofin's rows alone.
 
 ### With Clean databases (recommended)
 
@@ -42,7 +44,7 @@ While still on 0.29.x:
 1. **Log out** — Settings → Account.
 2. Run **Clean databases**.
 3. Install the development repository and install the 0.9x zip.
-4. Log in and choose the libraries the libraries to sync.
+4. Log in and choose the libraries to sync.
 
 ### By deleting the database files
 
@@ -51,9 +53,18 @@ If you have already updated, or would rather not use the tool, close Kodi and de
 - `Database/MyVideos*.db` and `Database/MyMusic*.db`. Kodi makes new, empty ones when it next starts.
 - `addon_data/plugin.video.kofin/kofin.db` (with `kofin.db-wal` and `kofin.db-shm` if they are there) and `addon_data/plugin.video.kofin/sync.json`.
 
-### Either way
+### Keeping local sources and other add-ons' content
 
-- **Kodi's whole video and music library is emptied**, local sources included. The empty library is checked once, at first set-up; add and scan local sources again after it.
+For 0.93.4 and later. While still on 0.29.x:
+
+1. Deselect every synced library in Kofin's settings and wait for the removal to finish.
+2. Close Kodi and delete `addon_data/plugin.video.kofin/kofin.db` (with `kofin.db-wal` and `kofin.db-shm` if they are there) and `addon_data/plugin.video.kofin/sync.json`.
+3. Install the development repository and install the 0.9x zip.
+4. Choose the libraries to sync.
+
+### Whichever way
+
+- The check is made once, at first set-up.
 - It is **per Kodi profile**.
 - Clean databases leaves Kodi's databases in the faster journal mode the SQL variant set; new database files start in Kodi's default. See [the effect on import time](#import-time-and-wal).
 
