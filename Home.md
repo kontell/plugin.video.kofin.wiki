@@ -13,7 +13,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[Installation]]
 - [[Migrating from Jellyfin-Kodi]]
 - [[First run]]
-- [[API sync variant]] — the 0.9x pre-releases for Kodi 22
+- [[API sync variant]]
 
 ## Using Kofin
 
