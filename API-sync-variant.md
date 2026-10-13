@@ -31,9 +31,7 @@ Both variants share an add-on id, so once the development repository is installe
 
 ## Upgrading from 0.29.x
 
-The two variants cannot share a library. The API variant does not adopt rows the SQL variant wrote, and the first time it sets a profile up Kodi's library must hold none of them. Until then it syncs nothing, and **Library status** on the Library tab of its settings reports **Library sync is off**; browsing and playback through the add-on still work.
-
-From 0.93.4, local sources and other add-ons' library content can stay. Up to 0.93.3, Kodi's video and music libraries both had to be empty.
+The two variants cannot share a library. The API variant does not adopt rows the SQL variant wrote, and the first time it sets a profile up Kodi's library must hold none of them; local sources and other add-ons' content can stay. Until then it syncs nothing, and **Library status** on the Library tab of its settings reports **Library sync is off**; browsing and playback through the add-on still work.
 
 **Clean before you update.** The API variant has no **Clean databases** button. The first two ways below empty Kodi's whole video and music library, local sources included; the third removes Kofin's rows alone.
 
@@ -55,7 +53,7 @@ If you have already updated, or would rather not use the tool, close Kodi and de
 
 ### Keeping local sources and other add-ons' content
 
-For 0.93.4 and later. While still on 0.29.x:
+While still on 0.29.x:
 
 1. Deselect every synced library in Kofin's settings and wait for the removal to finish.
 2. Close Kodi and delete `addon_data/plugin.video.kofin/kofin.db` (with `kofin.db-wal` and `kofin.db-shm` if they are there) and `addon_data/plugin.video.kofin/sync.json`.
@@ -64,7 +62,6 @@ For 0.93.4 and later. While still on 0.29.x:
 
 ### Whichever way
 
-- The check is made once, at first set-up.
 - It is **per Kodi profile**.
 - Clean databases leaves Kodi's databases in the faster journal mode the SQL variant set; new database files start in Kodi's default. See [the effect on import time](#import-time-and-wal).
 
