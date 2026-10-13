@@ -13,11 +13,11 @@ Browsing, playback, downloads, SyncPlay and everything else outside the sync are
 
 ## Why it exists
 
-Kodi's [add-on rules](https://kodi.wiki/view/Add-on_rules) do not allow an add-on to open Kodi's databases, and that is how the SQL variant syncs, as jellyfin-kodi did before it. The API variant is the sync rebuilt inside those rules, so that Kofin can be submitted to Kodi's official repository.
+Kodi's [add-on rules](https://kodi.wiki/view/Add-on_rules) do not allow an add-on to open Kodi's databases, and that is how the SQL variant syncs, as jellyfin-kodi did before it. The API variant is the sync rebuilt inside those rules.
 
-- **Only Kodi's public interfaces.** Each synced library is offered to Kodi as a plugin source. Kodi's scanner imports it the way it imports a folder of files, and Kofin keeps the rows current through JSON-RPC. Kofin's own state stays in its add-on data folder.
-- **Nothing else in Kodi is touched.** Kofin changes only the rows Kodi filed from Kofin's own paths, so local sources and other add-ons' library content can share the library with it.
-- **A new Kodi version cannot block the sync.** With no database to write there is no [[database version gate|Kodi version support]].
+- Each synced library is offered to Kodi as a plugin source. Kodi's scanner imports it the way it imports a folder of files, and Kofin keeps the rows current through JSON-RPC. Kofin's own state stays in its add-on data folder.
+- Kofin changes only the rows Kodi filed from Kofin's own paths, so local sources and other add-ons' library content can share the library with it.
+- With no database to write there is no [[database version gate|Kodi version support]].
 
 ## Kodi 21 "Omega"
 
@@ -25,11 +25,9 @@ The API variant needs interfaces that Kodi 22 added. It does not install on Omeg
 
 ## Installing
 
-The 0.9x releases are pre-releases, published in the **Kontell Development Repository** and not in the stable one. Install [repository.kontell.dev-1.0.0.zip](https://kontell.github.io/repository.kontell/repository.kontell.dev-1.0.0.zip) the way [[Installation]] describes for the stable repository, or install a zip from the [releases page](https://github.com/kontell/plugin.video.kofin/releases), where they are marked **Pre-release**.
+The 0.9x releases are pre-releases, published in the **Kontell Development Repository**. Install [repository.kontell.dev-1.0.0.zip](https://kontell.github.io/repository.kontell/repository.kontell.dev-1.0.0.zip).
 
 Both variants share an add-on id, so once the development repository is installed Kodi's automatic updates take 0.29.x to 0.9x. If you already use Kofin, read the next section first.
-
-Read each release's notes before updating between pre-releases; some ask for a library to be imported again.
 
 ## Upgrading from 0.29.x
 
@@ -42,9 +40,9 @@ The two variants cannot share a library. The API variant does not adopt rows the
 While still on 0.29.x:
 
 1. **Log out** — Settings → Account.
-2. Run **Clean databases**, the button that appears once you are logged out. Answer **Yes** when it offers to remove the music library; that library has to be empty too. Kodi restarts when it is done.
-3. Install the development repository and let Kofin update, or install the 0.9x zip.
-4. Log in and choose your libraries. The first import follows.
+2. Run **Clean databases**.
+3. Install the development repository and install the 0.9x zip.
+4. Log in and choose the libraries the libraries to sync.
 
 ### By deleting the database files
 
@@ -56,7 +54,6 @@ If you have already updated, or would rather not use the tool, close Kodi and de
 ### Either way
 
 - **Kodi's whole video and music library is emptied**, local sources included. The empty library is checked once, at first set-up; add and scan local sources again after it.
-- Nothing on the Jellyfin server changes. Watched state, resume points and favourites come back with the import.
 - It is **per Kodi profile**.
 - Clean databases leaves Kodi's databases in the faster journal mode the SQL variant set; new database files start in Kodi's default. See [the effect on import time](#import-time-and-wal).
 
@@ -90,13 +87,11 @@ What the SQL variant does and the API variant does not, as of 0.93.2.
 | A collection whose movies have all left | Can stay behind as an empty set | Removed |
 | Import time | Kodi's default journal mode | Much shorter, see below |
 
-The companion writes Kodi's databases, which is exactly what the add-on rules forbid, so it is published in the Kontell repository only and will never be in the official one. For the same reason it is tied to Kodi's database version, as the SQL variant is: a version it has not been tested against is left untouched.
-
-**It is a stopgap.** Each thing it does stands in for an interface Kodi lacks. The intention is to contribute those interfaces to Kodi and to retire the companion by Kodi 23.
+The companion add-on writes Kodi's databases. **It is a stopgap.** Each thing it does stands in for an interface Kodi lacks. The intention is to contribute those interfaces to Kodi and to retire the companion by Kodi 23.
 
 #### Import time and WAL
 
-The largest thing the companion changes is not a feature. Kodi creates its databases with a rollback journal, where each small write it commits is a journal file created, synced to disk and removed. On slow storage that is most of an import. The companion switches Kodi's databases to write-ahead logging (WAL) and adds three indexes for the name lookups Kodi's scanner makes for every cast member, tag and studio.
+Kodi creates its databases with a rollback journal, where each small write it commits is a journal file created, synced to disk and removed. On slow storage that is most of an import. The companion switches Kodi's databases to write-ahead logging (WAL) and adds three indexes for the name lookups Kodi's scanner makes for every cast member, tag and studio.
 
 First imports on a Raspberry Pi 3 with its databases on an SD card:
 
@@ -110,7 +105,7 @@ The journal mode is kept in the database file. It stays after the companion is r
 
 ### Still open
 
-These need a change in Kodi and are not covered by the companion.
+These are not covered by the companion.
 
 **Music**
 
