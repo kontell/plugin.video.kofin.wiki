@@ -123,6 +123,6 @@ These are not covered by the companion.
 
 **Downloads and playlists**
 
-- The download badge is on movies and episodes, not on seasons and shows, and there is no Downloaded episodes node.
+- There is no Downloaded episodes library node.
 - Music-library download subscriptions are not available; playlist subscriptions are.
 - The **Save playlist to Jellyfin** and **Download playlist** context menu entries are not there yet.
