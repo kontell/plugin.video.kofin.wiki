@@ -121,5 +121,4 @@ These are not covered by the companion.
 **Downloads and playlists**
 
 - There is no Downloaded episodes library node.
-- Music-library download subscriptions are not available; playlist subscriptions are.
 - The **Save playlist to Jellyfin** and **Download playlist** context menu entries are not there yet.
