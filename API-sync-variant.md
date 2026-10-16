@@ -66,10 +66,11 @@ Going back to 0.29.x needs the same clean start: the SQL variant does not adopt 
 - **Library status** on the Library tab lists each synced library with what is in Kodi and what is on the server, and names a library that needs a Repair.
 - Kodi's own Movies and TV shows nodes are added beside Kofin's the first time the tree is written. The home screen shows them after one Kodi restart.
 - Settings that only steered the direct database writer are gone: **Clean databases**, **Refresh boxsets**, the actor artwork pre-cache, the sync-during-playback limits and the language invoker toggle. A library leaves Kodi when you deselect it.
+- An album or an artist with no songs has no entry in Kodi's music library.
 
 ## Feature gaps
 
-What the SQL variant does and the API variant does not, as of 0.93.2.
+What the SQL variant does and the API variant does not, as of 0.93.6.
 
 ### Closed by the companion add-on
 
@@ -108,17 +109,13 @@ These are not covered by the companion.
 
 **Music**
 
-- Recently added albums are ordered by when Kodi scanned them, not by the server's date added.
+- Recently added albums are ordered by when Kodi scanned them, not by the server's date added, and an album the server changes goes back to the top.
 - Artists are matched by name, and artist MusicBrainz ids are not sent.
-- An album or an artist with no songs does not appear.
 - Kodi's music library is one tree; there are no per-library music nodes.
-- Song ratings are not synced.
 
 **TV shows and movies**
 
-- A special with no episode number and a season with no episodes cannot be filed by Kodi. They appear when browsing through the add-on.
-- A collection none of whose movies are synced does not appear.
-- A show's date added is the one Kodi derives from its newest episode.
+- A special with no episode number cannot be filed by Kodi. It appears when browsing through the add-on.
 - Watched state is synced for the movie, not for each of its versions.
 
 **Downloads and playlists**
