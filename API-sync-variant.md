@@ -111,11 +111,13 @@ These are not covered by the companion.
 
 - Recently added albums are ordered by when Kodi scanned them, not by the server's date added, and an album the server changes goes back to the top.
 - Artists are matched by name, and artist MusicBrainz ids are not sent.
+- An artist's information lists the albums they are album artist of, not the albums they only feature on.
 - Kodi's music library is one tree; there are no per-library music nodes.
 
 **TV shows and movies**
 
 - Watched state is synced for the movie, not for each of its versions.
+- Playing an item can replace its video, audio and subtitle details with what Kodi found during playback, a transcode's included. The server's details are not put back; the SQL variant puts them back when the item next changes on the server.
 
 **Downloads and playlists**
 
