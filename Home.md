@@ -14,6 +14,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[Migrating from Jellyfin-Kodi]]
 - [[First run]]
 - [[API sync variant]]
+- [[Kodi 23]]
 
 ## Using Kofin
 

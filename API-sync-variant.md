@@ -4,12 +4,14 @@ Kofin exists in two variants under one add-on id. Both sync your Jellyfin librar
 
 | | SQL variant | API variant |
 | --- | --- | --- |
-| Versions | 0.29.x and earlier | 0.90 and later |
+| Versions | 0.29.x and earlier | 0.90 to 0.94 |
 | Kodi | 21 "Omega" and 22 "Piers" | 22 "Piers" only |
 | How it syncs | Writes Kodi's video and music databases directly | Kodi's scanner and JSON-RPC, with no database access |
 | Published in | Kontell Repository | Kontell Development Repository, as pre-releases |
 
 Browsing, playback, downloads, SyncPlay and everything else outside the sync are the same in both.
+
+On Kodi 23, Kofin 0.95 and later are the API variant with Kodi doing what the companion add-on does here: see [[Kodi 23]].
 
 ## Why it exists
 
@@ -25,9 +27,9 @@ The API variant needs interfaces that Kodi 22 added. It does not install on Omeg
 
 ## Installing
 
-The 0.9x releases are pre-releases, published in the **Kontell Development Repository**. Install [repository.kontell.dev-1.0.0.zip](https://kontell.github.io/repository.kontell/repository.kontell.dev-1.0.0.zip).
+The 0.9x releases are pre-releases, published in the **Kontell Development Repository**. Install [repository.kontell.dev-1.0.1.zip](https://kontell.github.io/repository.kontell/repository.kontell.dev-1.0.1.zip).
 
-Both variants share an add-on id, so once the development repository is installed Kodi's automatic updates take 0.29.x to 0.9x. If you already use Kofin, read the next section first.
+Both variants share an add-on id, and Kodi updates an add-on only from the repository it was installed from: installing the development repository does not move 0.29.x to 0.9x by itself, so install Kofin from the Kontell Development Repository. If you already use Kofin, read the next section first.
 
 ## Upgrading from 0.29.x
 
@@ -87,7 +89,7 @@ What the SQL variant does and the API variant does not, as of 0.93.6.
 | A collection whose movies have all left | Can stay behind as an empty set | Removed |
 | Import time | Kodi's default journal mode | Much shorter, see below |
 
-The companion add-on writes Kodi's databases. **It is a stopgap.** Each thing it does stands in for an interface Kodi lacks. The intention is to contribute those interfaces to Kodi and to retire the companion by Kodi 23.
+The companion add-on writes Kodi's databases. **It is a stopgap.** Each thing it does stands in for an interface Kodi 22 lacks. On Kodi 23 Kofin does all of it without the companion: see [[Kodi 23]].
 
 #### Import time and WAL
 

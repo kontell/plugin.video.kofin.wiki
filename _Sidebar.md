@@ -6,6 +6,7 @@
 - [[Migrating from Jellyfin-Kodi]]
 - [[First run]]
 - [[API sync variant]]
+- [[Kodi 23]]
 
 **Using Kofin**
 
