@@ -115,7 +115,6 @@ These are not covered by the companion.
 
 **TV shows and movies**
 
-- A special with no episode number cannot be filed by Kodi. It appears when browsing through the add-on.
 - Watched state is synced for the movie, not for each of its versions.
 
 **Downloads and playlists**
