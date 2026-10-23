@@ -8,7 +8,7 @@ It is built to work with contributions currently drafted on kontell/xbmc, where 
 
 | Kofin | Kodi | Published in |
 | --- | --- | --- |
-| 0.96 and later | 22 "Piers", and 23q | Kontell Development Repository |
+| 0.96 and later | 22 "Piers", and 23Q | Kontell Development Repository |
 | 0.29.2 | 21 "Omega" and 22 "Piers" | Kontell Repository |
 
 ## What each Kodi gets
@@ -34,7 +34,7 @@ Both repositories, and how to install them, are at [kontell/repository.kontell](
 
 ## Migration from 0.29 series
 
-Libraries cannot be migrated, you must **clean before you update.** Kofin 0.96 has no **Clean databases** button. The first two ways below empty Kodi's whole video and music library, local sources included; the third removes Kofin's rows alone.
+Libraries cannot be migrated, you must **clean before you update.** Kofin 0.96 has no **Clean databases** button.
 
 ### With Clean databases
 
