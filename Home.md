@@ -4,7 +4,7 @@ Kodi video and music add-on for Jellyfin.
 
 Browse your Jellyfin libraries through the add-on, or sync them into Kodi's own database so they behave like a local Kodi library.
 
-Requires Kodi 22 "Piers" or Kodi 23, and Jellyfin 10.11 or later. See [[Kodi versions]].
+Requires Kodi 21 or later and Jellyfin 10.11 or later. See [[Kodi versions]].
 
 For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/pvr.kofin) add-on.
 
