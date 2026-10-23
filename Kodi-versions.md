@@ -6,7 +6,7 @@ Kofin 0.96 uses the Kodi API to sync Jellyfin libraries to Kodi databases, it ru
 
 It is built to work with contributions currently drafted on kontell/xbmc, where those contribs are not available it falls back to upstream Kodi capability either in v22 or v23.
 
-| Kofin | Kodi | [Published](https://github.com/kontell/repository.kontell) in |
+| Kofin | Kodi | [Published](https://github.com/kontell/repository.kontell) |
 | --- | --- | --- |
 | 0.96 and later | 22 "Piers", and 23Q | Kontell Development Repository |
 | 0.29.2 | 21 "Omega" and 22 "Piers" | Kontell Repository |
