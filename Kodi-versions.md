@@ -6,7 +6,7 @@ Kofin 0.96 uses the Kodi API to sync Jellyfin libraries to Kodi databases, it ru
 
 It is built to work with contributions currently drafted on kontell/xbmc, where those contribs are not available it falls back to upstream Kodi capability either in v22 or v23.
 
-| Kofin | Kodi | Published in |
+| Kofin | Kodi | [Published](https://github.com/kontell/repository.kontell) in |
 | --- | --- | --- |
 | 0.96 and later | 22 "Piers", and 23Q | Kontell Development Repository |
 | 0.29.2 | 21 "Omega" and 22 "Piers" | Kontell Repository |
@@ -30,10 +30,6 @@ Kodi 23 gains the rows below through [changes to Kodi](https://github.com/kontel
 | [[SyncPlay]] fine sync | Through the inputstream.tempo add-on | A group member follows the group's commands | Keeps the group's position between commands |
 
 \* Kodi's databases use a rollback journal unless something switches them to write-ahead logging. To enable it by hand, close Kodi and run `sqlite3 <file> 'PRAGMA journal_mode=WAL'` on each `MyVideos*.db` and `MyMusic*.db` in the profile's `userdata/Database` folder.
-
-## Installing
-
-Both repositories, and how to install them, are at [kontell/repository.kontell](https://github.com/kontell/repository.kontell).
 
 ## Migration from 0.29 series
 
