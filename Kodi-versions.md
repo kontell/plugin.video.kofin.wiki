@@ -15,7 +15,7 @@ Kodi 23 gains the rows below through [changes to Kodi](https://github.com/kontel
 | --- | --- | --- |
 | Library sync through Kodi's scanner and JSON-RPC | yes | yes |
 | A movie's versions | The default version is imported and plays; the others are not imported | Grouped under the movie as they are imported |
-| A version or an extra removed on the server | Stays until the movie leaves Kodi | Leaves Kodi at the next sync |
+| A version or an extra removed on the server | Leaves with Kodi's **Clean library** on Kodi 23; on Kodi 22 it stays until the movie leaves | Leaves Kodi at the next sync |
 | Season plots | Set when the show is imported | Follow the server |
 | Favourite episodes | In Kofin's own views | Tagged in Kodi's library, and the **Favorite episodes** node lists them |
 | Default, forced and hearing-impaired stream flags | Not set | Set |
