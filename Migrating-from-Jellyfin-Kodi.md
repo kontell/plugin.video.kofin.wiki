@@ -1,16 +1,12 @@
 # Migrating from Jellyfin-Kodi
 
-Both add-ons write to Kodi's own database, so they must not be syncing libraries at the same time and the old data has to go before Kofin syncs (Kofin can be used along side jellyfin-kodi to browse libraries).
+Both add-ons put your Jellyfin libraries into Kodi's own library, so they must not be syncing at the same time, and jellyfin-kodi's rows have to go before Kofin syncs. Kofin can be used alongside jellyfin-kodi to browse libraries.
 
-1. **Disable or uninstall jellyfin-kodi.** Its background service must not be running.
-2. **Install Kofin** and open Add-ons → Video add-ons → Kofin → Settings → Account.
-3. **Run "Clean databases"** — the button is only visible while logged out.
+1. **Remove jellyfin-kodi's library** with its own tool: its settings → **Reset local Kodi database**.
+2. **Disable or uninstall jellyfin-kodi.** Its background service must not be running.
+3. **Install Kofin** and carry on with [[First run]].
 
-Clean databases removes jellyfin-kodi's and Kofin's library data, nodes and playlists, and offers to remove the music library, cached server artwork and custom library nodes as well.
-
-Cleaning is **per Kodi profile**. Run it in every profile that synced.
-
-Then carry on with [[First run]].
+Resetting is **per Kodi profile**. Do it in every profile that synced.
 
 ## What does not carry over
 

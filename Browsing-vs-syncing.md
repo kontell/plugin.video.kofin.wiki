@@ -14,12 +14,12 @@ The library stays on the server. Kofin fetches each listing as you open it, and 
 
 ## Syncing
 
-Kofin writes the library into Kodi's own database, and playback resolves back through the add-on. This is how [jellyfin-kodi](https://github.com/jellyfin/jellyfin-kodi) works.
+Kofin offers the library to Kodi's scanner, which imports it into Kodi's own library, and playback resolves back through the add-on. Kodi's databases are Kodi's: Kofin keeps the rows current through JSON-RPC.
 
 - The content *is* a Kodi library: skins, widgets, "recently added" and Kodi's own context menus all work with no idea Jellyfin is involved.
 - Browsing is local, so it is fast even when the server is not.
 - A background service keeps it current — over a websocket, and faster still with a [[Companion server plugins]].
-- Downloads get their own Downloaded movies, shows and episodes entries.
+- Downloads get their own Downloaded movies and Downloaded shows entries, and a Downloaded music playlist.
 - The first sync takes a while, proportional to the library size.
 
 ## Choosing

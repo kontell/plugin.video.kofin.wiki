@@ -5,8 +5,7 @@
 - [[Installation]]
 - [[Migrating from Jellyfin-Kodi]]
 - [[First run]]
-- [[API sync variant]]
-- [[Kodi 23]]
+- [[Kodi versions]]
 
 **Using Kofin**
 
@@ -25,7 +24,6 @@
 **Keeping it working**
 
 - [[Troubleshooting]]
-- [[Kodi version support]]
 - [[Companion server plugins]]
 - [[Uninstalling]]
 

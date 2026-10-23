@@ -4,19 +4,17 @@ Every tab in Kofin's settings, in order. Defaults in brackets.
 
 ## Account
 
-Server address, **Log in…** / **Log out**, and the server and user you are connected as. **Use Jellyfin's default tracks** (on by default) makes playback honour the audio and subtitle preferences on your Jellyfin account; **Jellyfin account settings** is only shown while that is on, and edits those preferences without leaving Kodi. **Test connection** re-checks the server without logging out.
-
-**Clean databases** (visible only while logged out) removes Kofin's and jellyfin-kodi's library data — see [[Migrating from Jellyfin-Kodi]] and [[Uninstalling]]. **Restart Kofin** bounces the background service.
+Server address, **Find servers on local network**, **Log in…** / **Log out**, and the server and user you are connected as. **Use Jellyfin's default tracks** (on by default) makes playback honour the audio and subtitle preferences on your Jellyfin account; **Jellyfin account settings** is only shown while that is on, and edits those preferences without leaving Kodi. **Test connection** re-checks the server without logging out. **Restart Kofin** bounces the background service.
 
 ## Library
 
 | | |
 | --- | --- |
 | **Select libraries to sync** | Which server libraries become Kodi library rows ([[Browsing vs syncing]]) |
-| **Synced libraries** / **Sync status** | Read-only: what is synced and how it is going |
-| **Update libraries** | Run a sync now |
-| **Repair libraries** | Re-build everything rather than only what changed |
-| **Refresh boxsets** | Rebuild movie sets |
+| **Library status** | What is synced, what is pending, what the sync is doing, and what this Kodi lacks ([[Kodi versions]]) |
+| **Update libraries** | Re-read every library from the server now |
+| **Scheduled full update** | Re-read every library this often, in days. Turn it on if the server lacks the Kofin Sync Queue plugin, or deletions there do not reach Kodi [off] |
+| **Repair libraries** | Remove and re-sync the libraries you pick, restoring watched state from the server |
 | **Notify about new content** | Toast when new items are added [on] |
 | **Movies: prefer critic rating** | Rotten Tomatoes instead of the community rating, rescaled to Kodi's ten [off] |
 
@@ -24,15 +22,12 @@ Server address, **Log in…** / **Log out**, and the server and user you are con
 
 | | |
 | --- | --- |
-| **Hide update status below (items)** | Silence the progress dialog for small syncs [100] |
-| **Sync during video playback** | Keep applying updates while watching [on] |
-| **Sync music playlists** | Mirror Jellyfin playlists to Music → Playlists → Kofin, one way [off] |
-| **Items per request** / **Download threads** | Sync pacing [50 / 3] |
-| **Compress artwork**, **Maximum artwork resolution** | Cap and re-encode art [off / unlimited] |
-| **Chapter images from the server** | Jellyfin chapter thumbnails in Kodi's chapter list [on] |
-| **Pre-cache cast images when idle** | Instant cast art in info dialogs, at ~60 KB a person [off] |
+| **Show library update progress** | Kodi's library-update progress while a library syncs [on] |
+| **Hide update status below (items)** | Hide that progress for syncs smaller than this [100] |
+| **Library nodes and playlists** | The Kofin library nodes and smart playlists, and Jellyfin playlists copied to Videos → Playlists → Kofin and Music → Playlists → Kofin. Off removes every node and playlist Kofin created and lists the synced libraries through Kofin's own entries instead [on] |
+| **Compress artwork**, **Maximum artwork resolution** | Cap and re-encode synced artwork [on / 1080] |
 
-## Skipping & Next up
+## Skipping & Play next
 
 Media segment skipping and the Play Next prompt. See [[Segment skipping and Up Next]].
 
@@ -55,9 +50,9 @@ Off by default; everything about it is [[Downloads]].
 | **Verify SSL certificate** | [on] |
 | **Notify on server connection changes** | [on] |
 | **Use the server's splashscreen as the backdrop** | Your server's own artwork behind the add-on [on] |
+| **Show cast in add-on listings** | Fetch cast and crew for the shorter add-on listings, so the information dialog can show them [off] |
 | **Resume offset (seconds)** | Rewind on resume [10 back] |
 | **Who's watching shortlist** | Which users the picker offers ([[Who's watching|Whos-watching]]) |
 | **Enable Delete from server** | Adds Delete to the Jellyfin actions menu. Permanent, and for everyone [off] |
 | **Delete without confirmation** | [off] |
 | **Offer to delete after watching** | Always asks, whatever the setting above says [off] |
-| **Reuse language invoker** | Faster plugin listings. Turn off if several skin widgets load `plugin://` paths at once; needs a Kodi restart [[Custom nodes and widgets]] [on] |

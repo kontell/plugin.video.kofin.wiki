@@ -19,9 +19,13 @@ Kofin tags its own lines `[kofin]`, so `grep kofin kodi.log` usually shows what 
 
 ## Common problems
 
-### "Sync paused: unknown Kodi database v###"
+### A feature is missing
 
-Kofin writes only the Kodi database versions it has been tested against and refuses the rest rather than risk your library. Browsing, playback and downloads still work — only syncing into Kodi's own database is paused. See [[Kodi version support]].
+**Library status** on the Library tab lists what the running Kodi lacks under **Not on this Kodi**. Nothing is wrong: the feature needs an interface this Kodi does not have. See [[Kodi versions]].
+
+### "Library sync is off"
+
+Kodi's library holds rows an earlier Kofin wrote directly, which this Kofin does not adopt. See [[Kodi versions]].
 
 ### Synced items vanish after a library scan
 
@@ -45,7 +49,7 @@ Clone what you want it to read:
 mkdir -p ~/dev && cd ~/dev
 git clone https://github.com/kontell/plugin.video.kofin.git
 git clone https://github.com/kontell/kodi-drive.git
-git clone --depth 1 --branch Omega https://github.com/xbmc/xbmc.git   # Kodi 21; use master for Kodi 22
+git clone --depth 1 https://github.com/xbmc/xbmc.git   # master covers Kodi 22 and 23
 git clone --depth 1 https://github.com/jellyfin/jellyfin.git
 cd ~/dev/plugin.video.kofin
 ```

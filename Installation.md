@@ -1,21 +1,19 @@
 # Installation
 
-Kofin needs Kodi 21 "Omega" or Kodi 22 "Piers", and a Jellyfin server on 10.11 or later.
+Kofin needs Kodi 22 "Piers" or Kodi 23, and a Jellyfin server on 10.11 or later. What each Kodi gets is on [[Kodi versions]].
 
 ## From the repository
 
-Install the [Kontell repository](https://github.com/kontell/repository.kontell) first — that is what keeps Kofin updated afterwards.
+Kofin is published as pre-releases in the **Kontell Development Repository**, which is what keeps it updated afterwards.
 
-1. Download the repository zip from its releases page.
+1. Download [repository.kontell.dev-1.0.1.zip](https://kontell.github.io/repository.kontell/repository.kontell.dev-1.0.1.zip) or later.
 2. In Kodi, Settings → System → Add-ons, turn on **Unknown sources**.
 3. Add-ons → Install from zip file → the repository zip.
-4. Add-ons → Install from repository → Kontell Repository → Video add-ons → Kofin.
+4. Add-ons → Install from repository → Kontell Development Repository → Video add-ons → Kofin.
 
 Kodi then updates Kofin along with everything else.
 
-## Recommended: inputstream.tempo
-
-[inputstream.tempo](https://github.com/kontell/inputstream.tempo) is what lets [[SyncPlay]] keep a group together between commands without skipping. It is a recommended dependency rather than a required one — it is a binary add-on and no build exists for every platform Kodi runs on — so Kodi offers it during installation where it can. Install **21.4.1 (Kodi 21) / 22.4.1 (Kodi 22) or later** from its [releases page](https://github.com/kontell/inputstream.tempo/releases); earlier builds are refused. Nothing else in Kofin needs it.
+The [Kontell Repository](https://github.com/kontell/repository.kontell) serves the 0.29 series, which writes Kodi's databases directly and is not developed further. A profile that ran it needs the clean start described on [[Kodi versions]].
 
 ## From a zip
 

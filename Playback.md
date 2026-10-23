@@ -31,16 +31,7 @@ The offered bitrates are **Context menu bitrates** on the Transcoding tab (3, 10
 
 ## Music
 
-**Transcode music** is separate and off by default. When on, **Maximum music bitrate** decides which tracks are worth transcoding, and **Music transcode codec** and **Music transcode bitrate** what they become.
-
-It also decides what Kofin writes into Kodi's music database, which is the part worth understanding before you flip it:
-
-| **Transcode music** | Each song row holds | |
-| --- | --- | --- |
-| **Off** | a direct link to your server — `…/Audio/<id>/stream.flac?static=true` | Kodi fetches the file itself. Nothing goes through the add-on, and the track arrives exactly as it is on the server. |
-| **On** | a `plugin://` path | Playback runs through Kofin, which is what lets it ask the server for a transcode. |
-
-**Changing it needs a repair.** The new form applies to songs written after the change, so existing rows keep the old one. Library tab → **Repair libraries**, and pick your music libraries.
+**Transcode music** is separate and off by default. When on, **Maximum music bitrate** decides which tracks are worth transcoding, and **Music transcode codec** and **Music transcode bitrate** what they become. Off, every song plays from the server untouched. Either way a song plays through Kofin, so the setting takes effect at the next play.
 
 ## See also
 
