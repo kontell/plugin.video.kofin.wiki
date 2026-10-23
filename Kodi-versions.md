@@ -18,6 +18,7 @@ Kodi 23 gains the rows below through [changes to Kodi](https://github.com/kontel
 | | Kodi v21 & v22, with Kofin 0.29.2 | Kodi v22 & v23 | kontell/xbmc |
 | --- | --- | --- | --- |
 | Library syncing | Kofin writes Kodi's databases directly | Kodi's scanner and JSON-RPC | Kodi's scanner and JSON-RPC |
+| Sync speed (WAL) | Fast, WAL on | Slow, WAL off\* | Faster, WAL on |
 | Movie versions | Grouped under the movie | The default version is imported and plays; the others are not imported | Grouped under the movie as they are imported |
 | A version or an extra removed on the server | Leaves Kodi at the next sync | Leaves with Kodi's **Clean library** on Kodi 23; on Kodi 22 it stays until the movie leaves | Leaves Kodi at the next sync |
 | Season plots | Follow the server | Set when the show is imported | Follow the server |
@@ -27,7 +28,6 @@ Kodi 23 gains the rows below through [changes to Kodi](https://github.com/kontel
 | Recently added albums | Follow the server's order | Ordered by when Kodi scanned them | Follow the server's order |
 | Chapter images | The server's images in the chapter list | None | The server's images in the chapter list, when a movie or an episode plays directly |
 | [[SyncPlay]] fine sync | Through the inputstream.tempo add-on | A group member follows the group's commands | Keeps the group's position between commands |
-| Sync speed (WAL) | Fast, WAL on | Slow, WAL off\* | Fast, WAL on |
 
 \* Kodi's databases use a rollback journal unless something switches them to write-ahead logging. To enable it by hand, close Kodi and run `sqlite3 <file> 'PRAGMA journal_mode=WAL'` on each `MyVideos*.db` and `MyMusic*.db` in the profile's `userdata/Database` folder.
 
