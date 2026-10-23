@@ -27,6 +27,9 @@ Kodi 23 gains the rows below through [changes to Kodi](https://github.com/kontel
 | Recently added albums | Follow the server's order | Ordered by when Kodi scanned them | Follow the server's order |
 | Chapter images | The server's images in the chapter list | None | The server's images in the chapter list, when a movie or an episode plays directly |
 | [[SyncPlay]] fine sync | Through the inputstream.tempo add-on | A group member follows the group's commands | Keeps the group's position between commands |
+| Sync speed (WAL) | Fast, WAL on | Slow, WAL off\* | Fast, WAL on |
+
+\* Kodi's databases use a rollback journal unless something switches them to write-ahead logging, and on these Kodis nothing does. To enable it by hand, close Kodi and run `sqlite3 <file> 'PRAGMA journal_mode=WAL'` on each `MyVideos*.db` and `MyMusic*.db` in the profile's `userdata/Database` folder. The mode stays in the file, and a database the 0.29 series ever wrote already has it.
 
 ## Installing
 
