@@ -13,7 +13,7 @@ It is built to work with contributions currently drafted on kontell/xbmc, where 
 
 ## What each Kodi gets
 
-Kodi 23 gains the rows below through [changes to Kodi](https://github.com/kontell/xbmc/pulls?q=is%3Apr+base%3Aconsolidated) that are not in Kodi itself yet. [kontell/xbmc releases](https://github.com/kontell/xbmc/releases) has builds of Kodi 23 that carry them. A Kodi 23 without them has what Kodi 22 has.
+Kodi 23 gains the rows below through changes to Kodi that are not in Kodi itself yet. [kontell/xbmc releases](https://github.com/kontell/xbmc/releases) has builds of Kodi 23 that carry them. A Kodi 23 without them has what Kodi 22 has.
 
 | | Kodi v21 & v22, with Kofin 0.29.2 | Kodi v22 & v23 | kontell/xbmc |
 | --- | --- | --- | --- |
