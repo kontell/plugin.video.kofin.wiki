@@ -19,7 +19,7 @@ Kofin offers the library to Kodi's scanner, which imports it into Kodi's own lib
 - The content *is* a Kodi library: skins, widgets, "recently added" and Kodi's own context menus all work with no idea Jellyfin is involved.
 - Browsing is local, so it is fast even when the server is not.
 - A background service keeps it current — over a websocket, and faster still with a [[Companion server plugins]].
-- Downloads get their own Downloaded movies and Downloaded shows entries, and a Downloaded music playlist.
+- Downloads get their own Downloaded movies, Downloaded shows and (on Kodi 23 with the Kontell changes) Downloaded episodes entries, and a Downloaded music playlist.
 - The first sync takes a while, proportional to the library size.
 
 ## Choosing

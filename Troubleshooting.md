@@ -23,6 +23,10 @@ Kofin tags its own lines `[kofin]`, so `grep kofin kodi.log` usually shows what 
 
 **Library status** on the Library tab lists what the running Kodi lacks under **Not on this Kodi**. Nothing is wrong: the feature needs an interface this Kodi does not have. See [[Kodi versions]].
 
+### "Kodi cannot import" in Library status
+
+Kodi's library holds a special only if it has an episode number. Select the line to see which ones. Give each an episode number on the server, or play them from the Kofin add-on.
+
 ### "Library sync is off"
 
 Kodi's library holds rows an earlier Kofin wrote directly, which this Kofin does not adopt. See [[Kodi versions]].

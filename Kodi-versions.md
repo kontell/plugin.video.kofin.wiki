@@ -23,6 +23,7 @@ Kodi 23 gains the rows below through changes to Kodi that are not in Kodi itself
 | A version or an extra removed on the server | Leaves Kodi at the next sync | Leaves with Kodi's **Clean library** on Kodi 23; on Kodi 22 it stays until the movie leaves | Leaves Kodi at the next sync |
 | Season plots | Follow the server | Set when the show is imported | Follow the server |
 | Favourite episodes | Tagged in Kodi's library, and the **Favorite episodes** node lists them | In Kofin's own views | Tagged in Kodi's library, and the **Favorite episodes** node lists them |
+| Downloaded episodes | The **Downloaded episodes** node lists them | **Downloaded shows** lists their shows | The **Downloaded episodes** node lists them |
 | Default, forced and hearing-impaired stream flags | Set | Not set | Set |
 | A collection whose movies have all left | Removed | Its empty set stays until **Clean library** runs; nothing lists it | Removed |
 | Recently added albums | Follow the server's order | Ordered by when Kodi scanned them | Follow the server's order |
