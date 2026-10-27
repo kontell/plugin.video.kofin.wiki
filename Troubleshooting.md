@@ -21,7 +21,7 @@ Kofin tags its own lines `[kofin]`, so `grep kofin kodi.log` usually shows what 
 
 ### A feature is missing
 
-**Library status** on the Library tab lists what the running Kodi lacks under **Not on this Kodi**. Nothing is wrong: the feature needs an interface this Kodi does not have. See [[Kodi versions]].
+**Library status** on the Library tab counts what the running Kodi lacks under **Not on this Kodi**; select the line to see which features. Nothing is wrong: the feature needs an interface this Kodi does not have. See [[Kodi versions]].
 
 ### "Kodi cannot import" in Library status
 

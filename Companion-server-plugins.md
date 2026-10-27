@@ -11,7 +11,7 @@ Optional Jellyfin server plugin, Kofin works better with them.
 
 Gives Kofin a typed change feed, so catching up after the add-on has been away touches only what actually changed instead of re-checking the library.
 
-Without it Kofin uses the official KodiSyncQueue plugin, or real-time websocket updates if you have neither. The Kofin settings Library tab tells you which of the three is used.
+Without it Kofin uses the official KodiSyncQueue plugin, or real-time websocket updates if you have neither. **Library status** on the Library tab says whether KofinSyncQueue is available; Kodi's log names which of the three is in use.
 
 ## SyncPlay V2
 

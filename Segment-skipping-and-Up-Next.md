@@ -4,7 +4,7 @@ Both are on the **Skipping & Next up** tab, default off.
 
 ## Media segments
 
-If you have a Jellyfin server plugin which creates media segments, turn on *React to media segments* and Kofin fetches them at playback start.
+If you have a Jellyfin server plugin which creates media segments, turn on **Skip media segments** and Kofin fetches them at playback start.
 
 Each type is set independently:
 
