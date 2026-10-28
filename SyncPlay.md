@@ -10,11 +10,11 @@ From that entry you can start a *New group*, join one someone else has running, 
 
 Everyone converges on the group's commands — start, pause, seek. Between commands, *fine sync* keeps a member on the group position without skipping: when a member has slipped, it plays a few percent faster or slower for a few seconds to catch up.
 
-Fine sync uses Kodi's own playback tempo and needs a Kodi 23 that carries the Kontell changes ([[Kodi versions]]). On any other Kodi a group member follows the group's commands, and Kofin says so once when you join a group. Kodi's *Sync playback to display* needs to be turned off for fine sync to work.
+Fine sync uses Kodi's own playback tempo and needs a Kodi 23 that carries the Kontell changes ([[Kodi versions]]). On any other Kodi a group member follows the group's commands, Kofin says so once when you join a group, and the three fine-sync settings below are greyed out. Kodi's *Sync playback to display* needs to be turned off for fine sync to work.
 
 On the SyncPlay tab:
 
-- **Fine sync** — on by default. A video correction decodes passthrough audio until the next item.
+- **Fine sync using tempo** — on by default. A video correction decodes passthrough audio until the next item.
 - *Largest video error closed by tempo (ms)* — up to this much slip is closed by a speed change; anything larger is closed with a skip. 5 seconds by default; higher means fewer skips and longer speed changes.
 - *Fastest video correction speed (%)* — the most playback speed may change during a correction, 25 % by default (a 2.5 second slip takes 10 seconds). Changes above 5 % ramp in and out rather than jumping. Lower is less noticeable but slower.
 - *Group notifications* shows members joining and leaving, and waiting-for-others messages. Errors are always shown regardless.
