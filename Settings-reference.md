@@ -19,8 +19,8 @@ Server address, **Find servers on local network**, **Log in…** / **Log out**, 
 | **Repair libraries** | Remove and re-sync the libraries you pick, restoring watched state from the server |
 | **Scheduled full update** | Re-read every library this often, in days. Turn it on if the server lacks the KofinSyncQueue plugin, or deletions there do not reach Kodi [off] |
 | **Library nodes and playlists** | The Kofin library nodes and smart playlists, and Jellyfin playlists copied to Videos → Playlists → Kofin and Music → Playlists → Kofin. Off removes every node and playlist Kofin created and lists the synced libraries through Kofin's own entries instead [on] |
+| **Maximum artwork resolution**, **Compress artwork** | Cap and re-encode synced artwork [1080 / on] |
 | **Movies: prefer critic rating** | Rotten Tomatoes instead of the community rating, rescaled to Kodi's ten [off] |
-| **Compress artwork**, **Maximum artwork resolution** | Cap and re-encode synced artwork [on / 1080] |
 
 ## Skipping & Play next
 
