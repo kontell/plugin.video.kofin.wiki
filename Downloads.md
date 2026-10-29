@@ -8,7 +8,7 @@ Turn on *Enable downloads* in the Downloads tab
 
 Context menu on any item → *Jellyfin actions* → *Download*. Shows offer to take the whole series. The same menu has *Cancel download* while one is running and *Delete download* on completion.
 
-Downloaded items get their own entries in Kodi's library — *Downloaded movies*, *Downloaded shows* and, on Kodi 23 with the Kontell changes, *Downloaded episodes* — and, for music, a *Downloaded music* playlist under Music → Playlists → Kofin.
+With **Library nodes and playlists** on (Settings → Library), downloaded items get their own entries in Kodi's library — *Downloaded movies*, *Downloaded shows* and, on Kodi 23 with the Kontell changes, *Downloaded episodes*. Downloaded music always gets a *Downloaded music* playlist under Music → Playlists → Kofin.
 
 Those entries are Kodi library rows, so *download from libraries you have synced*. Downloading from a browse-only library works and the file plays from disk, but it never appears in those entries — and once the server is unreachable there is no listing left to reach it through. See [[Browsing vs syncing]].
 
