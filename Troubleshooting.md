@@ -33,7 +33,7 @@ Kodi's library holds rows an earlier Kofin wrote directly, which this Kofin does
 
 ### Synced items vanish after a library scan
 
-Look in `userdata/advancedsettings.xml` for `<cleanonupdate>true</cleanonupdate>`. Kodi's clean pass treats plugin paths as missing files and deletes the rows. Kofin warns about this at startup and deliberately will not edit the file for you — remove the setting yourself.
+Look in `userdata/advancedsettings.xml` for `<cleanonupdate>true</cleanonupdate>` and remove it. On Kodi 22, a clean that runs while Kofin is disabled or failing deletes Kofin's video items. A music update while Kofin is disabled or failing deletes every song on Kodi 22 and Kodi 23, with the setting on or off. See [[Library syncing]].
 
 ### A custom node or widget doesn't appear
 
