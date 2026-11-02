@@ -73,3 +73,7 @@ With it on, Kodi cleans the library after each library update. If that update ru
 Kofin does not need the setting: it removes items that leave the server. For anything left over, run **Clean library** by hand with Kofin enabled.
 
 Leaving it off does not protect music. On both versions, a music update while Kofin is disabled or failing deletes every song, with the setting on or off.
+
+## Manual clean
+
+Don't use with Kofin disabled on v22 as it will ask for confirmation for every folder (potentially thousands). Remove libraries through Kofin settings.
