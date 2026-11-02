@@ -10,6 +10,7 @@
 **Using Kofin**
 
 - [[Browsing vs syncing]]
+- [[Library syncing]]
 - [[Playback]]
 - [[Audio and subtitles]]
 - [[Lyrics]]
