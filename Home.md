@@ -19,6 +19,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 
 - [[Browsing vs syncing]]
 - [[Library syncing]]
+- [[Kofin and Local Libraries]]
 - [[Playback]]
 - [[Audio and subtitles]]
 - [[Lyrics]]

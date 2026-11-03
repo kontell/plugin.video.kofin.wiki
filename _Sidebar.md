@@ -11,6 +11,7 @@
 
 - [[Browsing vs syncing]]
 - [[Library syncing]]
+- [[Kofin and Local Libraries]]
 - [[Playback]]
 - [[Audio and subtitles]]
 - [[Lyrics]]
