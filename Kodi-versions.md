@@ -28,7 +28,7 @@ Kodi 23 gains the rows below through changes to Kodi that are not in Kodi itself
 | A collection whose movies have all left | Removed | Its empty set stays until **Clean library** runs; nothing lists it | Removed |
 | Recently added albums | Follow the server's order | Ordered by when Kodi scanned them | Follow the server's order |
 | Chapter images | The server's images in the chapter list | None | The server's images in the chapter list, when a movie or an episode plays directly |
-| [[SyncPlay]] fine sync | Through the inputstream.tempo add-on | A group member follows the group's commands | Keeps the group's position between commands |
+| [[SyncPlay]] fine sync | Through the inputstream.tempo add-on | A group member follows the group's commands only | Uses fine sync between commands |
 
 \* Kodi's databases use a rollback journal unless something switches them to write-ahead logging. To enable it by hand, close Kodi and run `sqlite3 <file> 'PRAGMA journal_mode=WAL'` on each `MyVideos*.db` and `MyMusic*.db` in the profile's `userdata/Database` folder.
 
