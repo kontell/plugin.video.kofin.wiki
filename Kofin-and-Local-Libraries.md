@@ -41,7 +41,7 @@ When you untick a library in Kofin, or an item leaves the server, only Kofin's i
 
 **Clean library** and **Repair libraries** keep your items. Run **Clean library** with Kofin enabled ([[Library syncing]] explains why).
 
-When you remove your own source from Kodi, or set its content to **None**, Kodi deletes a show it shares with Kofin, Kofin's episodes included. Kofin notices and imports them again within seconds. A movie that is a version of Kofin's stays, playing Kofin's copy.
+When you remove a local source from Kodi, or set its content to **None**, Kodi deletes a show it shares with Kofin, Kofin's episodes included. Kofin notices and imports them again within seconds. A movie that is a version of Kofin's stays, playing Kofin's copy.
 
 Kofin also imports again anything of its own that you remove from Kodi's library with **Remove from library**. To remove Kofin's items, untick the library in **Select libraries to sync**, or remove them on the server.
 
