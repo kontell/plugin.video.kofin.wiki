@@ -18,7 +18,7 @@ Kodi 23 gains the rows below through changes to Kodi that are not in Kodi itself
 | | Kodi v21 & v22, with Kofin 0.29.2 | Kodi v22 & v23 | kontell/xbmc |
 | --- | --- | --- | --- |
 | Library syncing | Kofin writes Kodi's databases directly | Kodi's scanner and JSON-RPC | Kodi's scanner and JSON-RPC |
-| Sync speed (WAL) | Fast, WAL on | Slow, WAL off\* | Faster, WAL on |
+| Sync speed (WAL) | Fast, WAL on | Fast, WAL off\* | Faster, WAL on |
 | Movie versions | Grouped under the movie | The default version is imported and plays; the others are not imported | Grouped under the movie as they are imported |
 | A version or an extra removed on the server | Leaves Kodi at the next sync | Leaves with Kodi's **Clean library** on Kodi 23; on Kodi 22 it stays until the movie leaves | Leaves Kodi at the next sync |
 | Season plots | Follow the server | Set when the show is imported | Follow the server |
