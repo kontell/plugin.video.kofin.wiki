@@ -41,7 +41,6 @@ Off by default; everything about it is [[Downloads]].
 
 | | |
 | --- | --- |
-| **Verify SSL certificate** | [on] |
 | **Notify on server connection changes** | [on] |
 | **Use the server's splashscreen as the backdrop** | Your server's own artwork behind the add-on [on] |
 | **Show cast in add-on listings** | Fetch cast and crew for the shorter add-on listings, so the information dialog can show them [off] |
