@@ -23,7 +23,7 @@ For Jellyfin Live TV, see the companion [Kofin PVR](https://github.com/kontell/p
 - [[Playback]]
 - [[Audio and subtitles]]
 - [[Lyrics]]
-- [[Segment skipping and Up Next]]
+- [[Segment skipping and Play Next]]
 - [[Downloads]]
 - [[SyncPlay]]
 - [[Who's watching|Whos-watching]]
