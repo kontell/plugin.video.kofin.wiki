@@ -1,6 +1,6 @@
-# Segment skipping and Up Next
+# Segment skipping and Play Next
 
-Both are on the **Skipping & Next up** tab, default off.
+Both are on the **Skipping & Play Next** tab, default off.
 
 ## Media segments
 
