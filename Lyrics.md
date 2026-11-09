@@ -7,4 +7,5 @@ If the **Kofin Lyrics** add-on (`script.kofin.lyrics`) is installed from the sam
 Skins can render the lyrics themselves — see [[Skin integration]].
 
 Kofin lyrics on Contuary
-<img width="1280" alt="lyrics" src="https://github.com/user-attachments/assets/6f3d834c-0bd9-4c52-931f-f76fe94fec03" />
+<img width="1280" alt="lyrics" src="https://github.com/user-attachments/assets/785cf763-84eb-4051-8717-e4b7e28047bb" />
+
