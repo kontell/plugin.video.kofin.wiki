@@ -8,7 +8,7 @@ It is built to work with contributions currently drafted on kontell/xbmc, where 
 
 | Kofin | Kodi | [Published](https://github.com/kontell/repository.kontell) |
 | --- | --- | --- |
-| 0.96 and later | 22 "Piers", and 23Q | Kontell Development Repository |
+| 0.96 and later | 22 "Piers", and 23Q | Kontell Repository |
 | 0.29.2 | 21 "Omega" and 22 "Piers" | Kontell Repository |
 
 ## What each Kodi gets
