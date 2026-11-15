@@ -77,3 +77,7 @@ Leaving it off does not protect music. On both versions, a music update while Ko
 ## Manual clean
 
 Don't use with Kofin disabled on v22 as it will ask for confirmation for every folder (potentially thousands). Remove libraries through Kofin settings.
+
+## Music - Update library on startup
+
+Don't enable this in Kodi as it may start removing music entries before the Kofin service has started, requiring Kofin to then put them back.
