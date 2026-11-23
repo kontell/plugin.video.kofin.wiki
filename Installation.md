@@ -6,8 +6,6 @@ Kofin needs Kodi 21 "Omega" or later, and a Jellyfin server on 10.11 or later. W
 
 Kofin is published in the Kontell Repository:
 
-## Repository Installation
-
 ### Option 1: Add as a file source
 
 1.  In Kodi, go to: Settings → File Manager → Add source
