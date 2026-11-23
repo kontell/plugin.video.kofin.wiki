@@ -1,22 +1,35 @@
 # Installation
 
-Kofin needs Kodi 22 "Piers" or Kodi 23, and a Jellyfin server on 10.11 or later. What each Kodi gets is on [[Kodi versions]].
+Kofin needs Kodi 21 "Omega" or later, and a Jellyfin server on 10.11 or later. What each Kodi gets is on [[Kodi versions]].
 
 ## From the repository
 
-Kofin is published as pre-releases in the **Kontell Development Repository**, which is what keeps it updated afterwards.
+Kofin is published in the Kontell Repository:
 
-1. Download [repository.kontell.dev-1.0.1.zip](https://kontell.github.io/repository.kontell/repository.kontell.dev-1.0.1.zip) or later.
-2. In Kodi, Settings → System → Add-ons, turn on **Unknown sources**.
-3. Add-ons → Install from zip file → the repository zip.
-4. Add-ons → Install from repository → Kontell Development Repository → Video add-ons → Kofin.
+## Repository Installation
 
-Kodi then updates Kofin along with everything else.
+### Option 1: Add as a file source
 
-The [Kontell Repository](https://github.com/kontell/repository.kontell) serves the 0.29 series, which writes Kodi's databases directly and is not developed further. A profile that ran it needs the clean start described on [[Kodi versions]].
+1.  In Kodi, go to: Settings → File Manager → Add source
+2.  Enter the URL: `https://kontell.github.io/repository.kontell/`
+3.  Name it (e.g. `Kontell`) and click OK
+4.  Go to: Add-ons → Install from zip file → Kontell
+5.  Select `repository.kontell-1.0.3.zip` and install it
+6.  Go to: Add-ons → Install from repository → Kontell Repository
 
-## From a zip
+### Option 2: Manual download
 
-Releases are also published as an installable zip on the [releases page](https://github.com/kontell/plugin.video.kofin/releases). Install it the same way as the repository zip. Updates are manual if you install this way.
+1.  Download the repository installer: [repository.kontell-1.0.3.zip](https://kontell.github.io/repository.kontell/repository.kontell-1.0.3.zip)
+2.  In Kodi, go to: Add-ons → Install from zip file
+3.  Browse to the downloaded zip and install it
+4.  Go to: Add-ons → Install from repository → Kontell Repository
+
+## Kofin Installation
+
+Add-ons -> Install from repository -> Kontell Repository -> Video add-ons -> Kofin
+
+## Manual Installation
+
+Releases are also published as an installable zip on the [releases page](https://github.com/kontell/plugin.video.kofin/releases). Install it the same way as the repository zip.
 
 Next: [[First run]], or [[Migrating from Jellyfin-Kodi]] if you are coming from that add-on.
