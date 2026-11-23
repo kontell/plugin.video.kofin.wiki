@@ -1,6 +1,6 @@
 # Installation
 
-Kofin needs Kodi 21 "Omega" or later, and a Jellyfin server on 10.11 or later. What each Kodi gets is on [[Kodi versions]].
+Kofin needs Kodi 21 "Omega" or later, and a Jellyfin server on 10.11 or later. What each Kodi gets is in [[Kodi versions]].
 
 ## From the repository
 
