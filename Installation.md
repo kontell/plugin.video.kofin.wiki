@@ -22,7 +22,7 @@ Kofin is published in the Kontell Repository:
 3.  Browse to the downloaded zip and install it
 4.  Go to: Add-ons → Install from repository → Kontell Repository
 
-## Kofin Installation
+### Kofin Installation
 
 Add-ons -> Install from repository -> Kontell Repository -> Video add-ons -> Kofin
 
