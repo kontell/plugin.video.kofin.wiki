@@ -1,6 +1,6 @@
 # Kodi versions
 
-Kofin v0.29.2 writes to Kodi databases directly as emby/ jellyfin for Kodi do, it runs on Kodi v21 & v22.
+Kofin v0.29 writes to Kodi databases directly as emby/ jellyfin for Kodi do, it runs on Kodi v21 & v22.
 
 Kofin 1.0.0 uses the Kodi API to sync Jellyfin libraries to Kodi databases, it runs on Kodi v22 & v23. 
 
