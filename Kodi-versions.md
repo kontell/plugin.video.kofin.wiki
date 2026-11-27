@@ -2,20 +2,20 @@
 
 Kofin v0.29.2 writes to Kodi databases directly as emby/ jellyfin for Kodi do, it runs on Kodi v21 & v22.
 
-Kofin 0.96 uses the Kodi API to sync Jellyfin libraries to Kodi databases, it runs on Kodi v22 & v23. 
+Kofin 1.0.0 uses the Kodi API to sync Jellyfin libraries to Kodi databases, it runs on Kodi v22 & v23. 
 
 It is built to work with contributions currently drafted on kontell/xbmc, where those contribs are not available it falls back to upstream Kodi capability either in v22 or v23.
 
 | Kofin | Kodi | [Published](https://github.com/kontell/repository.kontell) |
 | --- | --- | --- |
-| 0.96 and later | 22 "Piers", and 23Q | Kontell Repository |
-| 0.29.2 | 21 "Omega" and 22 "Piers" | Kontell Repository |
+| 1.0.0 and later | 22 "Piers", and 23Q | Kontell Repository |
+| 0.29 | 21 "Omega" and 22 "Piers" | Kontell Repository |
 
 ## What each Kodi gets
 
 Kodi 23 gains the rows below through changes to Kodi that are not in Kodi itself yet. [kontell/xbmc releases](https://github.com/kontell/xbmc/releases) has builds of Kodi 23 that carry them. A Kodi 23 without them has what Kodi 22 has.
 
-| | Kodi v21 & v22, with Kofin 0.29.2 | Kodi v22 & v23 | kontell/xbmc |
+| | Kodi v21 & v22, with Kofin 0.29 | Kodi v22 & v23 | kontell/xbmc |
 | --- | --- | --- | --- |
 | Library syncing | Kofin writes Kodi's databases directly | Kodi's scanner and JSON-RPC | Kodi's scanner and JSON-RPC |
 | Sync speed (WAL) | Fast, WAL on | Fast, WAL off\* | Faster, WAL on |
@@ -34,15 +34,15 @@ Kodi 23 gains the rows below through changes to Kodi that are not in Kodi itself
 
 ## Migration from 0.29 series
 
-Libraries cannot be migrated, you must **clean before you update.** Kofin 0.96 has no **Clean databases** button.
+Libraries cannot be migrated, you must **clean before you update.** Kofin 1.0.0 has no **Clean databases** button.
 
 ### With Clean databases
 
-While still on 0.29.2:
+While still on 0.29:
 
 1. **Log out** — Settings → Account.
 2. Run **Clean databases**.
-3. Install the development repository and install Kofin from it.
+3. Install Kofin 1.0.0.
 4. Log in and choose the libraries to sync.
 
 ### By deleting the database files
@@ -57,4 +57,4 @@ If you have already updated, or would rather not use the tool, close Kodi and de
 - It is **per Kodi profile**.
 - Clean databases leaves Kodi's databases in the faster journal mode the 0.29 series set; new database files start in Kodi's default.
 
-Going back to 0.29.2 needs the same clean start: it does not adopt a library Kofin 0.96 filed either.
+Going back to 0.29 needs the same clean start: it does not adopt a library Kofin 1.0.0 filed either.
