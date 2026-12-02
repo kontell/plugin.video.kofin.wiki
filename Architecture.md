@@ -4,11 +4,13 @@ A map for anyone reading the source. The design records live in `docs/` in the r
 
 ## Two processes
 
-**The plugin** (`default.py` → `lib/kofin/plugin/`) handles every `plugin://` invocation — listings, playback resolution, context items, settings buttons, and the listings Kodi's scanner reads. It is started fresh for each one and must stay thin.
+**The plugin** (`lib/default.py` → `lib/kofin/plugin/`) handles every `plugin://` invocation — listings, playback resolution, context items, settings buttons, and the listings Kodi's scanner reads. It is started fresh for each one and must stay thin.
 
-**The service** (`service.py` → `lib/kofin/service/`) runs in the background for as long as Kodi does: syncing, the websocket, player monitoring, downloads and SyncPlay. Anything with state belongs here.
+**The service** (`lib/service.py` → `lib/kofin/service/`) runs in the background for as long as Kodi does: syncing, the websocket, player monitoring, downloads and SyncPlay. Anything with state belongs here.
 
 The two talk through a closed set of messages (`core/ipc.py`) and a small set of shared window properties (`core/state.py`). Nothing else crosses.
+
+The context menu's entries are scripts of their own (`lib/context_*.py`), each a call into `lib/kofin/plugin/`. Every entry script sits in `lib/`, beside the `kofin` package it imports, because Kodi puts a script's own folder first on its `sys.path`.
 
 ## Where things are
 
